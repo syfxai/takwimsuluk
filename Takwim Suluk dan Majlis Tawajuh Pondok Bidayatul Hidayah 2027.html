@@ -1,0 +1,2916 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Takwim Suluk dan Majlis Tawajuh Pondok Bidayatul Hidayah 2027</title>
+
+  <!-- Tailwind CSS untuk susun atur responsif -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fon Google: Inter (jelas & moden) + Cormorant Garamond (aksen klasik kalendar) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#f4f1ea',
+            paper: '#fffdf9',
+            ink: '#1d2420',
+            emeraldBrand: {
+              50: '#ecf7f2',
+              100: '#d4ede2',
+              200: '#addbcd',
+              600: '#0f6a4e',
+              700: '#0c523c',
+              800: '#093c2c',
+            },
+            goldAccent: {
+              300: '#e3c888',
+              400: '#cca24c',
+              500: '#b38932',
+            },
+            holidayRed: {
+              50: '#fef2f2',
+              100: '#fee2e2',
+              600: '#dc2626',
+              700: '#b91c1c',
+            },
+            schoolSky: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              500: '#0ea5e9',
+              700: '#0369a1',
+            },
+            ramadanTint: {
+              50: '#fdf2f6',
+              100: '#fae3ec',
+              600: '#be3f72',
+              700: '#982c59',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* ============================================================
+       ASAS GAYA BERSIH & MINIMALIS (BEBAS SERABUT)
+       ============================================================ */
+    html {
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f4f1ea;
+      color: #1d2420;
+      overflow-x: hidden;
+    }
+
+    /* Kad kertas utama kalendar */
+    .paper-card {
+      background-color: #fffdf9;
+      border: 1px solid rgba(180, 155, 108, 0.34);
+      box-shadow: 0 12px 32px -12px rgba(29, 36, 32, 0.14), 0 2px 6px rgba(29, 36, 32, 0.04);
+    }
+
+    button:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    /* Nombor kalendar serif sejajar & kemas (lining tabular) */
+    .cal-num {
+      font-variant-numeric: lining-nums tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Timbunan helaian tipis di bawah pad kalendar */
+    .paper-deck {
+      position: relative;
+      isolation: isolate;
+    }
+    .paper-deck::before,
+    .paper-deck::after {
+      content: '';
+      position: absolute;
+      border-radius: 0 0 20px 20px;
+      pointer-events: none;
+      z-index: -1;
+      border: 1px solid rgba(180, 155, 108, 0.25);
+      transition: transform 0.28s ease;
+    }
+    .paper-deck::before {
+      left: 10px;
+      right: 10px;
+      bottom: -6px;
+      height: 18px;
+      background: #f5efe3;
+    }
+    .paper-deck::after {
+      left: 20px;
+      right: 20px;
+      bottom: -11px;
+      height: 16px;
+      background: #ece4d4;
+    }
+
+    /* Gegelung emas minimalis untuk kalendar dinding & koyak harian */
+    .ring-wire {
+      width: 11px;
+      height: 24px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #8f6b24 0%, #f1da9c 40%, #b58932 70%, #6e5016 100%);
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.26), inset 0 1px 1px rgba(255, 255, 255, 0.65);
+      position: relative;
+    }
+    .ring-hole {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: #e9e2d3;
+      box-shadow: inset 0 1.5px 2px rgba(28, 22, 12, 0.28);
+      margin-top: 6px;
+    }
+
+    /* Corak geometri halus HANYA pada jalur Program Suluk */
+    .suluk-strip {
+      background-color: #e4f3ec;
+      background-image: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M8 1.5 L14.5 8 L8 14.5 L1.5 8 Z' fill='none' stroke='%230f6a4e' stroke-opacity='0.14' stroke-width='0.9'/%3E%3C/svg%3E");
+    }
+    .suluk-solid {
+      background-color: #0e5c44;
+      background-image: url("data:image/svg+xml,%3Csvg width='18' height='18' viewBox='0 0 18 18' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M9 2 L16 9 L9 16 L2 9 Z' fill='none' stroke='%23e3c888' stroke-opacity='0.28' stroke-width='0.9'/%3E%3C/svg%3E");
+    }
+
+    /* Penanda berlian hijau berornamen emas untuk Bulanan & Lailatul Zikri */
+    .takwim-diamond {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      background: #0f6a4e;
+      border: 1.5px solid #d4ae5a;
+      transform: rotate(45deg);
+      border-radius: 1.5px;
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       PETUNJUK VISUAL INTERAKTIF: BUCU LIPATAN KERTAS (DOG-EAR)
+       ============================================================ */
+    .corner-peel {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 46px;
+      height: 46px;
+      z-index: 25;
+      cursor: pointer;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      overflow: hidden;
+      border-bottom-right-radius: 20px;
+      transition: width 0.42s cubic-bezier(0.22, 1, 0.36, 1), height 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .corner-peel::before {
+      content: '';
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(315deg, #dfd4be 0%, #f1e9da 36%, #fffdf9 49%, rgba(28, 22, 12, 0.06) 52%, transparent 60%);
+      box-shadow: -4px -4px 14px rgba(24, 22, 14, 0.11);
+      clip-path: polygon(100% 0, 0 100%, 100% 100%);
+      transition: filter 0.35s ease;
+    }
+    .corner-peel:hover,
+    .corner-peel:focus-visible {
+      width: 68px;
+      height: 68px;
+      outline: none;
+    }
+    .corner-peel .peel-arrow {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #0c523c;
+      opacity: 0.72;
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+    }
+    .corner-peel:hover .peel-arrow {
+      opacity: 1;
+      transform: translate(1.5px, 1.5px);
+    }
+
+    /* ============================================================
+       ANIMASI LIPATAN KERTAS MELENGKUNG (GAYA jQUERY TURN.JS)
+       ============================================================ */
+    .flip-stage {
+      position: relative;
+      touch-action: pan-y;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+
+    /* Tindanan interaktif yang melengkung secara masa nyata ketika ditarik */
+    .curl-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 40;
+      overflow: visible;
+    }
+
+    /* Ruang berbingkai bucu bulat untuk halaman bawah & bayang lipatan */
+    .curl-clip-box {
+      position: absolute;
+      inset: 0;
+      border-radius: 20px;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .curl-under-sheet,
+    .curl-front-sheet {
+      position: absolute;
+      inset: 0;
+      border-radius: 20px;
+      overflow: hidden;
+      pointer-events: none;
+      will-change: clip-path, opacity;
+    }
+
+    .curl-front-sheet .corner-peel,
+    .curl-under-sheet .corner-peel,
+    .curl-bleed .corner-peel {
+      display: none !important;
+    }
+
+    /* Bayang jatuh lembut di atas halaman baharu yang sedang terdedah */
+    .curl-cast-shadow {
+      position: absolute;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      transform-origin: 0 50%;
+      will-change: transform, opacity;
+      background: linear-gradient(
+        90deg,
+        rgba(34, 24, 12, 0.28) 0px,
+        rgba(34, 24, 12, 0.14) 24px,
+        rgba(34, 24, 12, 0.04) 56px,
+        transparent 96px
+      );
+    }
+
+    /* Pembalut drop-shadow untuk bahagian belakang kertas yang terangkat */
+    .curl-flap-shadow-wrap {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      filter: drop-shadow(-3px 6px 14px rgba(24, 18, 10, 0.22));
+      will-change: opacity;
+    }
+
+    /* Helaian belakang kertas dengan latar krim legap (dipotong poligon terpantul) */
+    .curl-flap {
+      position: absolute;
+      pointer-events: none;
+      background-color: #f6efe2;
+      will-change: clip-path;
+    }
+
+    /* Bayangan cetakan tipis menembusi belakang kertas sebenar */
+    .curl-bleed {
+      position: absolute;
+      transform-origin: 0 0;
+      opacity: 0.13;
+      filter: grayscale(0.25) contrast(0.92);
+      pointer-events: none;
+      overflow: hidden;
+      border-radius: 20px;
+      will-change: transform;
+    }
+
+    /* Kesan silinder cahaya & lembah lipatan lembut pada bahagian belakang kertas */
+    .curl-underside-shade {
+      position: absolute;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      transform-origin: 0 50%;
+      background: linear-gradient(
+        90deg,
+        rgba(46, 33, 14, 0.22) 0px,
+        rgba(255, 253, 248, 0.88) 18px,
+        rgba(248, 240, 226, 0.48) 54px,
+        rgba(222, 208, 184, 0.26) 132px,
+        rgba(232, 221, 202, 0.44) 100%
+      );
+      will-change: transform;
+    }
+
+    /* Sorotan denyut lembut bila pengguna klik acara dalam senarai sisi */
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(15, 106, 78, 0.45); transform: scale(1); }
+      50% { box-shadow: 0 0 0 7px rgba(15, 106, 78, 0); transform: scale(1.04); }
+      100% { box-shadow: 0 0 0 0 rgba(15, 106, 78, 0); transform: scale(1); }
+    }
+    .cell-pulse {
+      animation: pulseRing 0.55s ease-out;
+      z-index: 20 !important;
+    }
+
+    /* Animasi panel perincian muncul lembut */
+    @keyframes softPop {
+      from { opacity: 0; transform: translateY(6px) scale(0.99); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .detail-pop {
+      animation: softPop 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Garisan koyakan halus */
+    .tear-line {
+      height: 1px;
+      background-image: linear-gradient(to right, rgba(180, 155, 108, 0.65) 55%, transparent 45%);
+      background-size: 9px 1px;
+      background-repeat: repeat-x;
+    }
+
+    /* Sorok bar skrol mendatar */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Transisi slaid laci bawah telefon */
+    .sheet-backdrop {
+      transition: opacity 0.22s ease;
+    }
+    .sheet-panel {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media print {
+      body { background: #fff !important; }
+      .no-print { display: none !important; }
+      .paper-card { box-shadow: none !important; }
+      .paper-deck::before, .paper-deck::after { display: none !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-emeraldBrand-100 selection:text-emeraldBrand-800">
+
+  <div class="w-full max-w-6xl mx-auto px-3 sm:px-6 py-3 sm:py-5 pb-14">
+
+    <!-- ============================================================
+         1. KEPALA RINGKAS (TAJUK PENUH PONDOK — KEMAS & RESPONSIF)
+         ============================================================ -->
+    <header class="flex items-start sm:items-center justify-between gap-3 mb-3 sm:mb-4 px-1">
+      <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+        <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-emeraldBrand-700 text-goldAccent-300 flex items-center justify-center shadow-sm shrink-0 border border-goldAccent-400/50">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2.2 L14.7 9.3 L21.8 12 L14.7 14.7 L12 21.8 L9.3 14.7 L2.2 12 L9.3 9.3 Z" fill="currentColor" fill-opacity="0.9"/>
+            <circle cx="12" cy="12" r="2.2" fill="#0c523c"/>
+          </svg>
+        </span>
+        <div class="min-w-0">
+          <h1 class="font-sans font-bold text-[15px] sm:text-xl leading-snug text-emeraldBrand-800 tracking-tight">
+            Takwim Suluk dan Majlis Tawajuh Pondok Bidayatul Hidayah 2027
+          </h1>
+          <div class="flex items-center gap-1.5 flex-wrap mt-0.5">
+            <span class="text-[10px] sm:text-[11px] font-semibold text-goldAccent-500 bg-white/90 border border-goldAccent-300/80 px-2 py-0.5 rounded-full whitespace-nowrap">
+              1448H–1449H
+            </span>
+            <p class="text-[11px] sm:text-xs text-stone-500">
+              Bulanan, Lailatul Zikri, Cuti Umum Malaysia &amp; Cuti Sekolah KPM
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Butang utiliti kecil -->
+      <div class="no-print flex items-center gap-1.5 shrink-0">
+        <button id="soundToggleBtn" type="button" aria-label="Togel bunyi selakan kertas" aria-pressed="true"
+          title="Bunyi selakan kertas"
+          class="h-9 px-2.5 sm:px-3 rounded-xl bg-emeraldBrand-50/90 border border-emeraldBrand-200 hover:border-goldAccent-400 text-emeraldBrand-700 flex items-center justify-center gap-1.5 shadow-sm transition active:scale-90">
+          <svg id="soundIconOn" class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg id="soundIconOff" class="w-4 h-4 shrink-0 text-stone-400 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="22" y1="9" x2="16" y2="15"></line>
+            <line x1="16" y1="9" x2="22" y2="15"></line>
+          </svg>
+          <span id="soundLabel" class="hidden sm:inline text-xs font-semibold">Bunyi</span>
+        </button>
+
+        <button id="printBtn" type="button" aria-label="Cetak kalendar" title="Cetak"
+          class="hidden sm:flex w-9 h-9 rounded-xl bg-white border border-stone-200/90 hover:border-goldAccent-400 text-stone-600 items-center justify-center shadow-sm transition active:scale-90">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- ============================================================
+         2. SATU BAR KAWALAN PADU (PENUKAR MOD + PENAPIS + NEGERI)
+         ============================================================ -->
+    <nav aria-label="Kawalan kalendar" class="no-print sticky top-2 z-30 mb-4 sm:mb-5">
+      <div class="bg-white/92 backdrop-blur-md border border-stone-200/90 shadow-lg shadow-stone-900/5 rounded-2xl p-2 sm:p-2.5 flex flex-col lg:flex-row lg:items-center gap-2">
+
+        <!-- Penukar Mod dengan kapsul hijau meluncur (Sliding Pill) -->
+        <div role="tablist" aria-label="Pilih mod paparan"
+          class="relative grid grid-cols-3 p-1 rounded-xl bg-stone-100/95 w-full lg:w-[300px] shrink-0 select-none">
+          <span id="viewSlider" aria-hidden="true"
+            class="absolute top-1 bottom-1 left-1 w-[calc((100%-8px)/3)] rounded-lg bg-emeraldBrand-700 shadow-sm transition-transform duration-300 ease-out"></span>
+
+          <button type="button" role="tab" data-view="year"
+            class="view-tab relative z-10 h-9 rounded-lg text-xs sm:text-[13px] font-semibold transition-colors duration-200">
+            12 Bulan
+          </button>
+          <button type="button" role="tab" data-view="month"
+            class="view-tab relative z-10 h-9 rounded-lg text-xs sm:text-[13px] font-semibold transition-colors duration-200">
+            1 Bulan
+          </button>
+          <button type="button" role="tab" data-view="day"
+            class="view-tab relative z-10 h-9 rounded-lg text-xs sm:text-[13px] font-semibold transition-colors duration-200">
+            1 Hari
+          </button>
+        </div>
+
+        <!-- Barisan Penapis Bersih (Berfungsi sebagai petunjuk warna sekali gus!) -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 lg:pb-0 lg:flex-1 lg:justify-end">
+          <button type="button" data-filter-mode="all" class="mode-chip shrink-0 h-9 px-3 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1.5 active:scale-95">
+            <span>Semua</span>
+          </button>
+          <button type="button" data-filter-mode="takwim" class="mode-chip shrink-0 h-9 px-3 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1.5 active:scale-95">
+            <span class="takwim-diamond"></span>
+            <span>Suluk &amp; Takwim</span>
+            <span id="countTakwim" class="text-[10px] opacity-75 font-bold"></span>
+          </button>
+          <button type="button" data-filter-mode="holiday" class="mode-chip shrink-0 h-9 px-3 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1.5 active:scale-95">
+            <span class="w-2.5 h-2.5 rounded-full bg-holidayRed-600 shrink-0"></span>
+            <span>Cuti Umum</span>
+            <span id="countHoliday" class="text-[10px] opacity-75 font-bold"></span>
+          </button>
+          <button type="button" data-filter-mode="school" class="mode-chip shrink-0 h-9 px-3 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1.5 active:scale-95">
+            <span class="w-3 h-1.5 rounded-full bg-schoolSky-500 shrink-0"></span>
+            <span>Cuti Sekolah</span>
+          </button>
+
+          <span class="h-5 w-px bg-stone-200 mx-0.5 shrink-0 hidden sm:block"></span>
+
+          <!-- Pilihan Negeri Kompak -->
+          <select id="stateSelect" aria-label="Pilih negeri"
+            class="shrink-0 h-9 rounded-full border border-stone-200 bg-stone-50 hover:bg-stone-100 pl-3 pr-7 text-xs font-semibold text-stone-700 cursor-pointer focus:outline-none focus:ring-2 focus:ring-emeraldBrand-600 transition">
+            <option value="ALL">Semua Negeri</option>
+            <option value="NATIONAL_ONLY">Kebangsaan Sahaja</option>
+            <option value="JHR">Johor</option>
+            <option value="KDH">Kedah</option>
+            <option value="KEL">Kelantan</option>
+            <option value="MLK">Melaka</option>
+            <option value="NSN">Negeri Sembilan</option>
+            <option value="PHG">Pahang</option>
+            <option value="PRK">Perak</option>
+            <option value="PLS">Perlis</option>
+            <option value="PNG">Pulau Pinang</option>
+            <option value="SBH">Sabah</option>
+            <option value="SWK">Sarawak</option>
+            <option value="SGR">Selangor</option>
+            <option value="TRG">Terengganu</option>
+            <option value="KUL">WP Kuala Lumpur</option>
+            <option value="LBN">WP Labuan</option>
+            <option value="PJY">WP Putrajaya</option>
+          </select>
+
+          <!-- Pilihan Kumpulan KPM (muncul kemas apabila Cuti Sekolah / Semua aktif) -->
+          <select id="schoolGroupSelect" aria-label="Kumpulan sekolah KPM"
+            class="shrink-0 h-9 rounded-full border border-stone-200 bg-stone-50 hover:bg-stone-100 pl-3 pr-7 text-xs font-semibold text-schoolSky-700 cursor-pointer focus:outline-none focus:ring-2 focus:ring-schoolSky-500 transition">
+            <option value="BOTH">KPM: A &amp; B</option>
+            <option value="A">KPM: Kump. A</option>
+            <option value="B">KPM: Kump. B</option>
+          </select>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ============================================================
+         3. PENTAS UTAMA KALENDAR
+         ============================================================ -->
+    <main id="calendarStage" class="mb-6">
+
+      <!-- MOD A: 12 BULAN (BERSIH & BOLEH KLIK) -->
+      <section id="viewYear" class="hidden detail-pop">
+        <div id="yearGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4"></div>
+      </section>
+
+      <!-- MOD B: 1 BULAN (KALENDAR DINDING INTERAKTIF + PANEL SISI PC) -->
+      <section id="viewMonth" class="hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+
+          <!-- Lajur Kiri: Kertas Kalendar 3D + Kawalan Selak -->
+          <div class="lg:col-span-8">
+            <div class="relative paper-deck pb-2.5">
+              <!-- Butang selak kiri / kanan terapung pada tepi kalendar (PC) -->
+              <button id="prevMonthSide" type="button" aria-label="Bulan sebelum"
+                class="no-print hidden sm:flex absolute -left-3.5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-white border border-stone-200 shadow-md text-emeraldBrand-800 hover:bg-emeraldBrand-700 hover:text-white hover:border-emeraldBrand-700 items-center justify-center transition active:scale-90">
+                ‹
+              </button>
+              <button id="nextMonthSide" type="button" aria-label="Bulan seterusnya"
+                class="no-print hidden sm:flex absolute -right-3.5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-white border border-stone-200 shadow-md text-emeraldBrand-800 hover:bg-emeraldBrand-700 hover:text-white hover:border-emeraldBrand-700 items-center justify-center transition active:scale-90">
+                ›
+              </button>
+
+              <!-- Pentas Selakan 3D -->
+              <div id="monthFlipStage" class="flip-stage touch-pan-y select-none">
+                <div id="monthPaperSheet" class="sheet-surface paper-card rounded-[20px] overflow-hidden relative"></div>
+              </div>
+            </div>
+
+            <!-- Bar navigasi nipis & petunjuk kod mini satu baris -->
+            <div class="no-print flex items-center justify-between gap-2 mt-4 px-1">
+              <button id="prevMonthMobile" type="button"
+                class="h-10 px-3.5 rounded-xl bg-white border border-stone-200 shadow-sm text-xs font-semibold text-emeraldBrand-800 hover:bg-stone-50 active:scale-95 transition">
+                ← Sebelum
+              </button>
+
+              <p class="text-[11px] text-stone-500 text-center hidden sm:block">
+                Leret kertas, klik bucu bawah, atau tekan <strong>← / →</strong> untuk menyelak
+              </p>
+
+              <select id="monthJumpSelect" aria-label="Lompat ke bulan"
+                class="h-10 px-3 rounded-xl bg-white border border-stone-200 shadow-sm text-xs font-semibold text-stone-700 focus:outline-none focus:ring-2 focus:ring-emeraldBrand-600 sm:hidden"></select>
+
+              <button id="nextMonthMobile" type="button"
+                class="h-10 px-3.5 rounded-xl bg-white border border-stone-200 shadow-sm text-xs font-semibold text-emeraldBrand-800 hover:bg-stone-50 active:scale-95 transition">
+                Seterusnya →
+              </button>
+            </div>
+
+            <!-- Petunjuk mini halus satu baris (tiada kotak besar!) -->
+            <div class="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[11px] text-stone-500">
+              <span class="inline-flex items-center gap-1.5"><span class="takwim-diamond !w-2 !h-2"></span>Bulanan / Zikri</span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-3.5 h-2 rounded-sm suluk-strip border border-emeraldBrand-600/35"></span>Suluk</span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-holidayRed-600"></span>Cuti Kebangsaan</span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full border-[1.75px] border-holidayRed-600 bg-white"></span>Cuti Negeri</span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-ramadanTint-100 border border-ramadanTint-600/50"></span>Ramadan</span>
+              <span class="inline-flex items-center gap-1.5"><span class="w-3.5 h-1 rounded-full bg-schoolSky-500"></span>Cuti KPM</span>
+            </div>
+
+            <!-- Kad Ringkas Tarikh Dipilih (Mobile sahaja — tekan untuk buka laci) -->
+            <button id="mobileSelectedBar" type="button"
+              class="no-print lg:hidden mt-4 w-full paper-card rounded-2xl p-3.5 text-left flex items-center justify-between gap-3 active:scale-[0.99] transition">
+              <div class="min-w-0">
+                <p id="mobileBarDate" class="font-bold text-sm text-emeraldBrand-800 truncate"></p>
+                <p id="mobileBarSub" class="text-xs text-stone-600 truncate mt-0.5"></p>
+              </div>
+              <span class="shrink-0 text-xs font-semibold text-emeraldBrand-700 bg-emeraldBrand-50 border border-emeraldBrand-200 px-3 py-1.5 rounded-full">
+                Butiran ↑
+              </span>
+            </button>
+          </div>
+
+          <!-- Lajur Kanan: Panel Interaktif Langsung (PC sahaja) -->
+          <aside class="hidden lg:block lg:col-span-4 space-y-4 sticky top-[88px]">
+            <div id="monthDetailPanel" class="paper-card rounded-2xl p-5"></div>
+            <div id="monthEventsList" class="paper-card rounded-2xl p-4"></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- MOD C: 1 HARI (KALENDAR KOYAK HARIAN KLASIK) -->
+      <section id="viewDay" class="hidden">
+        <div class="max-w-lg mx-auto">
+          <!-- Pintasan tarikh penting -->
+          <div id="quickJumpRow" class="no-print flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2.5 mb-1"></div>
+
+          <!-- Pentas Helaian Koyak 3D -->
+          <div class="relative paper-deck pb-2.5">
+            <button id="prevDaySide" type="button" aria-label="Hari sebelum"
+              class="no-print hidden sm:flex absolute -left-12 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white border border-stone-200 shadow-md text-emeraldBrand-800 hover:bg-emeraldBrand-700 hover:text-white items-center justify-center transition active:scale-90 text-lg">
+              ‹
+            </button>
+            <button id="nextDaySide" type="button" aria-label="Hari seterusnya"
+              class="no-print hidden sm:flex absolute -right-12 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white border border-stone-200 shadow-md text-emeraldBrand-800 hover:bg-emeraldBrand-700 hover:text-white items-center justify-center transition active:scale-90 text-lg">
+              ›
+            </button>
+
+            <div id="dayFlipStage" class="flip-stage touch-pan-y select-none">
+              <div id="dayPaperSheet" class="sheet-surface paper-card rounded-[20px] overflow-hidden relative"></div>
+            </div>
+          </div>
+
+          <!-- Kawalan bawah mod 1 Hari -->
+          <div class="no-print mt-4 flex items-center justify-between gap-2">
+            <button id="prevDayBtn" type="button"
+              class="h-10 px-4 rounded-xl bg-white border border-stone-200 shadow-sm text-xs font-semibold text-emeraldBrand-800 hover:bg-stone-50 active:scale-95 transition">
+              ← Hari Sebelum
+            </button>
+
+            <input id="dayDateInput" type="date" min="2027-01-01" max="2027-12-31" aria-label="Pilih tarikh 2027"
+              class="h-10 px-2.5 rounded-xl bg-white border border-stone-200 shadow-sm text-xs font-semibold text-stone-700 focus:outline-none focus:ring-2 focus:ring-emeraldBrand-600" />
+
+            <button id="nextDayBtn" type="button"
+              class="h-10 px-4 rounded-xl bg-white border border-stone-200 shadow-sm text-xs font-semibold text-emeraldBrand-800 hover:bg-stone-50 active:scale-95 transition">
+              Seterusnya →
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============================================================
+         4. RUJUKAN LENGKAP (BOLEH LIPAT — DEFAULT TERTUTUP AGAR KEMAS)
+         ============================================================ -->
+    <section class="no-print mt-6">
+      <button id="toggleRefBtn" type="button" aria-expanded="false"
+        class="w-full paper-card rounded-2xl px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 text-left hover:border-goldAccent-400 transition group">
+        <div>
+          <h2 class="font-semibold text-sm text-emeraldBrand-800">Rujukan Lengkap &amp; Nota Rasmi 2027</h2>
+          <p class="text-[11px] text-stone-500 mt-0.5">Klik untuk buka jadual penuh Takwim Suluk, Cuti Umum Malaysia &amp; Cuti Sekolah KPM</p>
+        </div>
+        <span id="refChevron" class="w-8 h-8 rounded-full bg-stone-100 group-hover:bg-emeraldBrand-50 text-stone-600 group-hover:text-emeraldBrand-700 flex items-center justify-center transition-transform duration-300">
+          ▾
+        </span>
+      </button>
+
+      <div id="refPanel" class="hidden mt-3 paper-card rounded-2xl p-4 sm:p-5 detail-pop">
+        <div class="flex flex-wrap items-center gap-1.5 pb-3 mb-4 border-b border-stone-200">
+          <button type="button" data-ref-tab="takwim" class="ref-tab px-3 py-1.5 rounded-full text-xs font-semibold border transition">
+            Takwim &amp; Suluk
+          </button>
+          <button type="button" data-ref-tab="holiday" class="ref-tab px-3 py-1.5 rounded-full text-xs font-semibold border transition">
+            Cuti Umum Malaysia
+          </button>
+          <button type="button" data-ref-tab="school" class="ref-tab px-3 py-1.5 rounded-full text-xs font-semibold border transition">
+            Cuti Sekolah KPM
+          </button>
+        </div>
+
+        <div id="refContent"></div>
+
+        <p class="mt-4 pt-3 border-t border-stone-200/80 text-[11px] text-stone-500 leading-relaxed">
+          <strong>Takwim Suluk dan Majlis Tawajuh Pondok Bidayatul Hidayah 2027</strong> (1448H–1449H). Sesi persekolahan 2027 bermula 4 Jan 2027. Tarikh hari kebesaran Islam bertanda <strong>*</strong> tertakluk pengisytiharan rasmi Penyimpan Mohor Besar Raja-Raja. Suluk Bersilam (23 Mei–4 Jun) adalah cadangan tertakluk pemeriksaan bersilam.
+        </p>
+      </div>
+    </section>
+
+    <!-- Kaki ringkas -->
+    <footer class="mt-5 text-center text-[11px] text-stone-500 font-medium">
+      Takwim Suluk dan Majlis Tawajuh Pondok Bidayatul Hidayah 2027 • 1448H–1449H
+    </footer>
+  </div>
+
+  <!-- ============================================================
+       LACI SLID BAWAH / MODAL (UNTUK KLIK TARIKH DI MOBILE & 12 BULAN)
+       ============================================================ -->
+  <div id="detailModal" class="no-print fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-4">
+    <div id="modalBackdrop" class="sheet-backdrop absolute inset-0 bg-stone-950/45 backdrop-blur-[2px] opacity-0"></div>
+    <div id="modalSheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
+      class="sheet-panel relative z-10 w-full sm:max-w-md max-h-[85vh] overflow-y-auto bg-paper rounded-t-3xl sm:rounded-2xl shadow-2xl border border-goldAccent-300/60 p-5 translate-y-full sm:translate-y-6 opacity-0">
+      <div class="w-10 h-1 rounded-full bg-stone-300 mx-auto mb-3 sm:hidden"></div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Notifikasi Toast -->
+  <div id="toast" role="status" aria-live="polite"
+    class="no-print fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 translate-y-3 transition-all duration-300 rounded-full bg-emeraldBrand-800 text-white px-4 py-2 text-xs font-medium shadow-xl border border-goldAccent-400/60"></div>
+
+  <!-- ============================================================
+       SKRIP APLIKASI: DATA LENGKAP 2027, SELAKAN 3D & INTERAKSI
+       ============================================================ -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ----------------------------------------------------------
+         1. KONSTANTA ASAS KALENDAR 2027 (BAHASA MELAYU)
+         ---------------------------------------------------------- */
+      const MONTHS_MS = [
+        'Januari', 'Februari', 'Mac', 'April', 'Mei', 'Jun',
+        'Julai', 'Ogos', 'September', 'Oktober', 'November', 'Disember',
+      ];
+      const MONTHS_SHORT = [
+        'Jan', 'Feb', 'Mac', 'Apr', 'Mei', 'Jun',
+        'Jul', 'Ogo', 'Sep', 'Okt', 'Nov', 'Dis',
+      ];
+      const DAYS_MS = ['Ahad', 'Isnin', 'Selasa', 'Rabu', 'Khamis', 'Jumaat', 'Sabtu'];
+      const DAYS_SHORT = ['Ahd', 'Isn', 'Sel', 'Rab', 'Kha', 'Jum', 'Sab'];
+      const DAYS_INITIAL = ['A', 'I', 'S', 'R', 'K', 'J', 'S'];
+      const GROUP_A_STATES = ['KDH', 'KEL', 'TRG'];
+
+      /* ----------------------------------------------------------
+         2. KEADAAN APLIKASI (STATE)
+         ---------------------------------------------------------- */
+      const state = {
+        view: 'month',             // 'year' | 'month' | 'day'
+        currentMonth: 0,           // 0 = Januari 2027
+        selectedDate: '2027-01-23', // Hari pertama berprogram penuh (Nisfu Syaaban)
+        filterMode: 'all',         // 'all' | 'takwim' | 'holiday' | 'school'
+        selectedState: 'ALL',
+        schoolGroup: 'BOTH',       // 'BOTH' | 'A' | 'B'
+        soundOn: true,
+        refOpen: false,
+        refTab: 'takwim',
+        isFlipping: false,
+      };
+
+      /* ----------------------------------------------------------
+         3. ANCHOR TAKWIM HIJRI MALAYSIA 2027 (1448H–1449H)
+         ---------------------------------------------------------- */
+      const HIJRI_ANCHORS = [
+        { start: '2026-12-11', month: 'Rejab', short: 'Rej', year: 1448 },
+        { start: '2027-01-10', month: 'Syaaban', short: 'Sya', year: 1448 },
+        { start: '2027-02-08', month: 'Ramadan', short: 'Ram', year: 1448 },
+        { start: '2027-03-10', month: 'Syawal', short: 'Syw', year: 1448 },
+        { start: '2027-04-09', month: 'Zulkaedah', short: 'Zka', year: 1448 },
+        { start: '2027-05-08', month: 'Zulhijjah', short: 'Zhj', year: 1448 },
+        { start: '2027-06-06', month: 'Muharram', short: 'Muh', year: 1449 },
+        { start: '2027-07-06', month: 'Safar', short: 'Saf', year: 1449 },
+        { start: '2027-08-04', month: 'Rabiulawal', short: 'Raw', year: 1449 },
+        { start: '2027-09-02', month: 'Rabiulakhir', short: 'Rak', year: 1449 },
+        { start: '2027-10-02', month: 'Jamadilawal', short: 'Jaw', year: 1449 },
+        { start: '2027-10-31', month: 'Jamadilakhir', short: 'Jak', year: 1449 },
+        { start: '2027-11-30', month: 'Rejab', short: 'Rej', year: 1449 },
+        { start: '2027-12-29', month: 'Syaaban', short: 'Sya', year: 1449 },
+      ];
+
+      /* ----------------------------------------------------------
+         4. DATA TAKWIM BULANAN, LAILATUL ZIKRI & PROGRAM SULUK 2027
+         ---------------------------------------------------------- */
+      const BULANAN_EVENTS = [
+        {
+          date: '2027-01-23',
+          title: 'Bulanan & Nisfu Syaaban',
+          note: 'Malam 15 Syaaban 1448H masuk selepas Maghrib (Ahad 24 Jan = 15 Syaaban).',
+          schedule: [
+            { session: 'Asar', items: 'Khataman, ulang kaji kafiat 10, merujuk muslimat, makan' },
+            { session: 'Isyak', items: 'Tawajuh, makan, solat sunat 100 rakaat' },
+          ],
+        },
+        { date: '2027-01-30', title: 'Lailatul Zikri' },
+        { date: '2027-03-27', title: 'Bulanan & Jamuan Raya' },
+        { date: '2027-03-30', title: 'Lailatul Zikri' },
+        { date: '2027-04-24', title: 'Bulanan' },
+        { date: '2027-04-29', title: 'Lailatul Zikri' },
+        { date: '2027-05-22', title: 'Bulanan' },
+        { date: '2027-05-29', title: 'Lailatul Zikri' },
+        { date: '2027-06-26', title: 'Bulanan' },
+        { date: '2027-06-30', title: 'Lailatul Zikri' },
+        { date: '2027-07-24', title: 'Bulanan' },
+        { date: '2027-07-30', title: 'Lailatul Zikri' },
+        { date: '2027-08-28', title: 'Bulanan' },
+        { date: '2027-08-29', title: 'Lailatul Zikri' },
+        { date: '2027-09-25', title: 'Bulanan' },
+        { date: '2027-09-29', title: 'Lailatul Zikri' },
+        { date: '2027-10-23', title: 'Bulanan' },
+        { date: '2027-10-30', title: 'Lailatul Zikri' },
+        { date: '2027-11-27', title: 'Bulanan' },
+        { date: '2027-11-30', title: 'Lailatul Zikri' },
+        { date: '2027-12-25', title: 'Bulanan', note: 'Serentak cuti umum Hari Krismas.' },
+        { date: '2027-12-30', title: 'Lailatul Zikri' },
+      ];
+
+      const SULUK_RANGES = [
+        {
+          id: 'suluk-ramadhan',
+          title: 'Suluk Ramadhan',
+          start: '2027-02-18',
+          end: '2027-02-28',
+          note: 'Berlangsung sepanjang 11–21 Ramadan 1448H.',
+        },
+        {
+          id: 'suluk-bersilam',
+          title: 'Suluk Bersilam',
+          start: '2027-05-23',
+          end: '2027-06-04',
+          note: 'Cadangan (tertakluk pemeriksaan bersilam).',
+        },
+        {
+          id: 'suluk-ogos',
+          title: 'Suluk Ogos',
+          start: '2027-08-26',
+          end: '2027-09-09',
+        },
+        {
+          id: 'suluk-disember',
+          title: 'Suluk Disember',
+          start: '2027-12-09',
+          end: '2027-12-28',
+          note: 'Berlangsung dalam tempoh Cuti Akhir Persekolahan KPM.',
+        },
+      ];
+
+      /* ----------------------------------------------------------
+         5. DATA TARIKH PENTING ISLAM 2027
+         ---------------------------------------------------------- */
+      const ISLAM_DATES = [
+        { date: '2027-01-06', title: 'Israk & Mikraj (27 Rejab 1448H)', note: 'Cuti umum di Kedah, N. Sembilan, Perlis & Terengganu.' },
+        { date: '2027-01-24', title: '15 Syaaban 1448H (Nisfu Syaaban)', note: 'Malam Nisfu Syaaban bermula selepas Maghrib Sabtu 23 Jan 2027.' },
+        { date: '2027-02-08', title: 'Awal Ramadan 1448H*', note: 'Permulaan puasa (tertakluk pengisytiharan rasmi).' },
+        { date: '2027-02-24', title: 'Nuzul Al-Quran (17 Ramadan 1448H)' },
+        { date: '2027-03-10', title: 'Hari Raya Aidilfitri (1 Syawal 1448H)*', note: 'Tertakluk pengisytiharan rasmi Penyimpan Mohor Besar Raja-Raja.' },
+        { date: '2027-05-08', title: 'Awal Zulhijjah 1448H' },
+        { date: '2027-05-16', title: 'Hari Arafah (9 Zulhijjah 1448H)' },
+        { date: '2027-05-17', title: 'Hari Raya Aidiladha (10 Zulhijjah 1448H)*', note: 'Tertakluk pengisytiharan rasmi.' },
+        { date: '2027-06-06', title: 'Awal Muharram (1 Muharram 1449H)' },
+        { date: '2027-06-15', title: 'Hari Asyura (10 Muharram 1449H)' },
+        { date: '2027-08-15', title: 'Maulidur Rasul (12 Rabiulawal 1449H)' },
+        { date: '2027-12-26', title: 'Israk & Mikraj (27 Rejab 1449H)', note: 'Berlaku kali kedua dalam tahun 2027.' },
+      ];
+
+      /* ----------------------------------------------------------
+         6. DATA CUTI UMUM MALAYSIA 2027
+         ---------------------------------------------------------- */
+      const PUBLIC_HOLIDAYS = [
+        { date: '2027-01-01', name: 'Tahun Baru', scope: 'national_excl', excl: ['JHR', 'KDH', 'KEL', 'PLS', 'TRG'], statesLabel: 'Kebangsaan kecuali JHR, KDH, KEL, PLS & TRG' },
+        { date: '2027-01-06', name: 'Israk & Mikraj', scope: 'state', states: ['KDH', 'NSN', 'PLS', 'TRG'], statesLabel: 'Kedah, N. Sembilan, Perlis & Terengganu' },
+        { date: '2027-01-14', name: 'Keputeraan YDPB Negeri Sembilan', scope: 'state', states: ['NSN'], statesLabel: 'Negeri Sembilan' },
+        { date: '2027-01-22', name: 'Thaipusam', scope: 'state', states: ['JHR', 'KUL', 'NSN', 'PNG', 'PRK', 'PJY', 'SGR'], statesLabel: 'JHR, KL, NSN, PNG, PRK, PJY & SGR' },
+        { date: '2027-02-01', name: 'Hari Wilayah Persekutuan', scope: 'state', states: ['KUL', 'LBN', 'PJY'], statesLabel: 'KL, Labuan & Putrajaya' },
+        { date: '2027-02-06', name: 'Tahun Baru Cina', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-02-07', name: 'Tahun Baru Cina (Hari ke-2)', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-02-08', name: 'Awal Ramadan*', scope: 'state', states: ['JHR', 'KDH'], statesLabel: 'Johor & Kedah' },
+        { date: '2027-02-20', name: 'Hari Pengisytiharan Kemerdekaan', scope: 'state', states: ['MLK'], statesLabel: 'Melaka' },
+        { date: '2027-02-24', name: 'Nuzul Al-Quran', scope: 'national_excl', excl: ['JHR', 'KDH', 'MLK', 'NSN', 'SBH', 'SWK'], statesLabel: 'Kebangsaan kecuali JHR, KDH, MLK, NSN, SBH & SWK' },
+        { date: '2027-03-04', name: 'Pertabalan Sultan Terengganu', scope: 'state', states: ['TRG'], statesLabel: 'Terengganu' },
+        { date: '2027-03-10', name: 'Hari Raya Aidilfitri*', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-03-11', name: 'Hari Raya Aidilfitri (Hari ke-2)*', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-03-12', name: 'Hari Raya Aidilfitri (Hari ke-3)*', scope: 'state', states: ['MLK'], statesLabel: 'Melaka' },
+        { date: '2027-03-23', name: 'Keputeraan Sultan Johor', scope: 'state', states: ['JHR'], statesLabel: 'Johor' },
+        { date: '2027-03-26', name: 'Good Friday', scope: 'state', states: ['SBH', 'SWK'], statesLabel: 'Sabah & Sarawak' },
+        { date: '2027-03-30', name: 'Hari Jadi TYT Sabah', scope: 'state', states: ['SBH'], statesLabel: 'Sabah' },
+        { date: '2027-04-26', name: 'Keputeraan Sultan Terengganu', scope: 'state', states: ['TRG'], statesLabel: 'Terengganu' },
+        { date: '2027-05-01', name: 'Hari Pekerja', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-05-16', name: 'Hari Arafah', scope: 'state', states: ['KEL', 'TRG'], statesLabel: 'Kelantan & Terengganu' },
+        { date: '2027-05-17', name: 'Hari Raya Haji (Aidiladha)*', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-05-17', name: 'Keputeraan Raja Perlis', scope: 'state', states: ['PLS'], statesLabel: 'Perlis' },
+        { date: '2027-05-18', name: 'Hari Raya Haji (Hari ke-2)*', scope: 'state', states: ['KDH', 'KEL', 'PLS', 'TRG'], statesLabel: 'Kedah, Kelantan, Perlis & Terengganu' },
+        { date: '2027-05-20', name: 'Hari Wesak', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-05-22', name: 'Hari Hol Pahang', scope: 'state', states: ['PHG'], statesLabel: 'Pahang' },
+        { date: '2027-05-30', name: 'Pesta Kaamatan', scope: 'state', states: ['LBN', 'SBH'], statesLabel: 'Labuan & Sabah' },
+        { date: '2027-05-31', name: 'Pesta Kaamatan (Hari ke-2)', scope: 'state', states: ['LBN', 'SBH'], statesLabel: 'Labuan & Sabah' },
+        { date: '2027-06-01', name: 'Hari Gawai', scope: 'state', states: ['SWK'], statesLabel: 'Sarawak' },
+        { date: '2027-06-02', name: 'Hari Gawai (Hari ke-2)', scope: 'state', states: ['SWK'], statesLabel: 'Sarawak' },
+        { date: '2027-06-06', name: 'Awal Muharram (Maal Hijrah)', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-06-07', name: 'Keputeraan YDP Agong', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-06-20', name: 'Keputeraan Sultan Kedah', scope: 'state', states: ['KDH'], statesLabel: 'Kedah' },
+        { date: '2027-07-07', name: 'Hari Warisan Dunia George Town', scope: 'state', states: ['PNG'], statesLabel: 'Pulau Pinang' },
+        { date: '2027-07-10', name: 'Hari Jadi TYT Pulau Pinang', scope: 'state', states: ['PNG'], statesLabel: 'Pulau Pinang' },
+        { date: '2027-07-11', name: 'Hari Hol Almarhum Sultan Iskandar', scope: 'state', states: ['JHR'], statesLabel: 'Johor' },
+        { date: '2027-07-22', name: 'Hari Sarawak', scope: 'state', states: ['SWK'], statesLabel: 'Sarawak' },
+        { date: '2027-07-30', name: 'Keputeraan Sultan Pahang', scope: 'state', states: ['PHG'], statesLabel: 'Pahang' },
+        { date: '2027-08-15', name: 'Maulidur Rasul', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-08-24', name: 'Hari Jadi TYT Melaka', scope: 'state', states: ['MLK'], statesLabel: 'Melaka' },
+        { date: '2027-08-31', name: 'Hari Kebangsaan (Merdeka)', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-09-16', name: 'Hari Malaysia', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-09-29', name: 'Keputeraan Sultan Kelantan', scope: 'state', states: ['KEL'], statesLabel: 'Kelantan' },
+        { date: '2027-09-30', name: 'Keputeraan Sultan Kelantan (H2)', scope: 'state', states: ['KEL'], statesLabel: 'Kelantan' },
+        { date: '2027-10-09', name: 'Hari Jadi TYT Sarawak', scope: 'state', states: ['SWK'], statesLabel: 'Sarawak' },
+        { date: '2027-10-28', name: 'Deepavali', scope: 'national_excl', excl: ['SWK'], statesLabel: 'Kebangsaan kecuali Sarawak' },
+        { date: '2027-11-05', name: 'Keputeraan Sultan Perak', scope: 'state', states: ['PRK'], statesLabel: 'Perak' },
+        { date: '2027-12-11', name: 'Keputeraan Sultan Selangor', scope: 'state', states: ['SGR'], statesLabel: 'Selangor' },
+        { date: '2027-12-24', name: 'Christmas Eve', scope: 'state', states: ['SBH'], statesLabel: 'Sabah' },
+        { date: '2027-12-25', name: 'Hari Krismas', scope: 'national', statesLabel: 'Kebangsaan' },
+        { date: '2027-12-26', name: 'Israk & Mikraj', scope: 'state', states: ['KDH', 'NSN', 'PLS', 'TRG'], statesLabel: 'Kedah, N. Sembilan, Perlis & Terengganu' },
+      ];
+
+      /* ----------------------------------------------------------
+         7. DATA CUTI SEKOLAH KPM 2027 (KUMPULAN A & B)
+         ---------------------------------------------------------- */
+      const SCHOOL_HOLIDAYS = [
+        // Kumpulan A (Kedah, Kelantan, Terengganu)
+        { group: 'A', start: '2027-02-08', end: '2027-02-08', name: 'Tambahan Cuti TBC', type: 'Tambahan', onlyStates: ['KEL', 'TRG'], note: 'Kelantan & Terengganu sahaja' },
+        { group: 'A', start: '2027-02-09', end: '2027-02-11', name: 'Tambahan Cuti TBC', type: 'Tambahan' },
+        { group: 'A', start: '2027-03-05', end: '2027-03-13', name: 'Cuti Penggal 1', type: 'Penggal', note: '9 hari (termasuk Aidilfitri)' },
+        { group: 'A', start: '2027-03-14', end: '2027-03-14', name: 'Tambahan Cuti Aidilfitri', type: 'Tambahan' },
+        { group: 'A', start: '2027-05-16', end: '2027-05-16', name: 'Tambahan Cuti Aidiladha', type: 'Tambahan' },
+        { group: 'A', start: '2027-05-18', end: '2027-05-18', name: 'Tambahan Cuti Aidiladha', type: 'Tambahan', onlyStates: ['KDH'], note: 'Kedah sahaja' },
+        { group: 'A', start: '2027-05-19', end: '2027-05-19', name: 'Tambahan Cuti Aidiladha / Wesak', type: 'Tambahan' },
+        { group: 'A', start: '2027-05-21', end: '2027-06-05', name: 'Cuti Pertengahan Tahun', type: 'Penggal', note: '16 hari' },
+        { group: 'A', start: '2027-08-27', end: '2027-09-04', name: 'Cuti Penggal 2', type: 'Penggal', note: '9 hari' },
+        { group: 'A', start: '2027-10-27', end: '2027-10-27', name: 'Tambahan Cuti Deepavali', type: 'Tambahan' },
+        { group: 'A', start: '2027-12-03', end: '2027-12-31', name: 'Cuti Akhir Persekolahan', type: 'Penggal', note: '29 hari' },
+
+        // Kumpulan B (Johor & semua negeri lain / WP)
+        { group: 'B', start: '2027-02-05', end: '2027-02-05', name: 'Tambahan Cuti TBC', type: 'Tambahan' },
+        { group: 'B', start: '2027-02-09', end: '2027-02-12', name: 'Tambahan Cuti TBC', type: 'Tambahan' },
+        { group: 'B', start: '2027-03-06', end: '2027-03-14', name: 'Cuti Penggal 1', type: 'Penggal', note: '9 hari (termasuk Aidilfitri)' },
+        { group: 'B', start: '2027-05-18', end: '2027-05-19', name: 'Tambahan Cuti Aidiladha / Wesak', type: 'Tambahan' },
+        { group: 'B', start: '2027-05-21', end: '2027-05-21', name: 'Tambahan Cuti Perayaan', type: 'Tambahan' },
+        { group: 'B', start: '2027-05-22', end: '2027-06-06', name: 'Cuti Pertengahan Tahun', type: 'Penggal', note: '16 hari' },
+        { group: 'B', start: '2027-08-28', end: '2027-09-05', name: 'Cuti Penggal 2', type: 'Penggal', note: '9 hari' },
+        { group: 'B', start: '2027-10-27', end: '2027-10-27', name: 'Tambahan Cuti Deepavali', type: 'Tambahan' },
+        { group: 'B', start: '2027-10-28', end: '2027-10-28', name: 'Tambahan Cuti Deepavali', type: 'Tambahan', onlyStates: ['SWK'], note: 'Sarawak sahaja' },
+        { group: 'B', start: '2027-10-29', end: '2027-10-29', name: 'Tambahan Cuti Deepavali', type: 'Tambahan', exclStates: ['SWK'], note: 'Kecuali Sarawak' },
+        { group: 'B', start: '2027-12-04', end: '2027-12-31', name: 'Cuti Akhir Persekolahan', type: 'Penggal', note: '28 hari' },
+      ];
+
+      const QUICK_JUMPS = [
+        { date: '2027-01-23', label: '23 Jan • Nisfu' },
+        { date: '2027-02-18', label: '18 Feb • Suluk Ram.' },
+        { date: '2027-03-10', label: '10 Mac • Raya' },
+        { date: '2027-03-27', label: '27 Mac • Jamuan' },
+        { date: '2027-05-23', label: '23 Mei • Bersilam' },
+        { date: '2027-08-26', label: '26 Ogo • Suluk' },
+        { date: '2027-08-31', label: '31 Ogo • Merdeka' },
+        { date: '2027-12-09', label: '9 Dis • Suluk' },
+        { date: '2027-12-25', label: '25 Dis • Bulanan' },
+      ];
+
+      /* ----------------------------------------------------------
+         8. FUNGSI PEMBANTU TARIKH, HIJRI & PENAPIS
+         ---------------------------------------------------------- */
+      const RAMADAN_START = '2027-02-08';
+      const RAMADAN_END = '2027-03-09';
+      let dayCache = {};
+
+      function esc(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function pad(n) {
+        return String(n).padStart(2, '0');
+      }
+
+      function makeKey(m, d) {
+        return `2027-${pad(m + 1)}-${pad(d)}`;
+      }
+
+      function parseKey(key) {
+        const [y, mo, d] = key.split('-').map(Number);
+        const dt = new Date(Date.UTC(y, mo - 1, d));
+        return { y, m: mo - 1, d, dow: dt.getUTCDay() };
+      }
+
+      function daysInMonth(m) {
+        return new Date(Date.UTC(2027, m + 1, 0)).getUTCDate();
+      }
+
+      function firstDow(m) {
+        return new Date(Date.UTC(2027, m, 1)).getUTCDay();
+      }
+
+      function keyToUtcMs(key) {
+        const [y, mo, d] = key.split('-').map(Number);
+        return Date.UTC(y, mo - 1, d);
+      }
+
+      function addDays(key, delta) {
+        const ms = keyToUtcMs(key) + delta * 86400000;
+        const dt = new Date(ms);
+        const y = dt.getUTCFullYear();
+        if (y !== 2027) return null;
+        return `${y}-${pad(dt.getUTCMonth() + 1)}-${pad(dt.getUTCDate())}`;
+      }
+
+      function formatShort(key) {
+        const p = parseKey(key);
+        return `${p.d} ${MONTHS_SHORT[p.m]} ${p.y}`;
+      }
+
+      function formatLong(key) {
+        const p = parseKey(key);
+        return `${DAYS_MS[p.dow]}, ${p.d} ${MONTHS_MS[p.m]} ${p.y}`;
+      }
+
+      function getHijri(key) {
+        const ms = keyToUtcMs(key);
+        let anchor = HIJRI_ANCHORS[0];
+        for (let i = 0; i < HIJRI_ANCHORS.length; i++) {
+          if (ms >= keyToUtcMs(HIJRI_ANCHORS[i].start)) anchor = HIJRI_ANCHORS[i];
+          else break;
+        }
+        const day = Math.floor((ms - keyToUtcMs(anchor.start)) / 86400000) + 1;
+        return {
+          day,
+          month: anchor.month,
+          short: anchor.short,
+          year: anchor.year,
+          full: `${day} ${anchor.month} ${anchor.year}H`,
+        };
+      }
+
+      function getHijriSpan(m) {
+        const first = getHijri(makeKey(m, 1));
+        const last = getHijri(makeKey(m, daysInMonth(m)));
+        if (first.year !== last.year) return `${first.month} ${first.year}H – ${last.month} ${last.year}H`;
+        if (first.month !== last.month) return `${first.month} – ${last.month} ${first.year}H`;
+        return `${first.month} ${first.year}H`;
+      }
+
+      function matchesState(h) {
+        const st = state.selectedState;
+        if (st === 'ALL') return true;
+        if (st === 'NATIONAL_ONLY') return h.scope === 'national' || h.scope === 'national_excl';
+        if (h.scope === 'national') return true;
+        if (h.scope === 'national_excl') return !(h.excl || []).includes(st);
+        return (h.states || []).includes(st);
+      }
+
+      function matchesSchool(s) {
+        if (state.schoolGroup !== 'BOTH' && s.group !== state.schoolGroup) return false;
+        const st = state.selectedState;
+        if (st !== 'ALL' && st !== 'NATIONAL_ONLY') {
+          if (s.onlyStates && !s.onlyStates.includes(st)) return false;
+          if (s.exclStates && s.exclStates.includes(st)) return false;
+        }
+        return true;
+      }
+
+      /* ----------------------------------------------------------
+         9. PEMBINAAN CACHE 365 HARI & AKSES TARIKH BERTAPIS
+         ---------------------------------------------------------- */
+      function buildCache() {
+        dayCache = {};
+        const ramStartMs = keyToUtcMs(RAMADAN_START);
+        const ramEndMs = keyToUtcMs(RAMADAN_END);
+
+        for (let m = 0; m < 12; m++) {
+          const total = daysInMonth(m);
+          for (let d = 1; d <= total; d++) {
+            const key = makeKey(m, d);
+            const ms = keyToUtcMs(key);
+            const isRamadan = ms >= ramStartMs && ms <= ramEndMs;
+            dayCache[key] = {
+              bulanan: [],
+              suluk: [],
+              holidaysRaw: [],
+              islam: [],
+              schoolRaw: [],
+              isRamadan,
+              ramadanDay: isRamadan ? Math.floor((ms - ramStartMs) / 86400000) + 1 : 0,
+              hijri: getHijri(key),
+            };
+          }
+        }
+
+        BULANAN_EVENTS.forEach((b) => {
+          if (dayCache[b.date]) dayCache[b.date].bulanan.push(b);
+        });
+
+        SULUK_RANGES.forEach((s) => {
+          const startMs = keyToUtcMs(s.start);
+          const endMs = keyToUtcMs(s.end);
+          const totalDays = Math.floor((endMs - startMs) / 86400000) + 1;
+          for (let i = 0; i < totalDays; i++) {
+            const k = addDays(s.start, i);
+            if (k && dayCache[k]) {
+              dayCache[k].suluk.push({ ...s, dayNum: i + 1, totalDays });
+            }
+          }
+        });
+
+        PUBLIC_HOLIDAYS.forEach((h) => {
+          if (dayCache[h.date]) dayCache[h.date].holidaysRaw.push(h);
+        });
+
+        ISLAM_DATES.forEach((item) => {
+          if (dayCache[item.date]) dayCache[item.date].islam.push(item);
+        });
+
+        SCHOOL_HOLIDAYS.forEach((s) => {
+          const totalDays = Math.floor((keyToUtcMs(s.end) - keyToUtcMs(s.start)) / 86400000) + 1;
+          for (let i = 0; i < totalDays; i++) {
+            const k = addDays(s.start, i);
+            if (k && dayCache[k]) dayCache[k].schoolRaw.push(s);
+          }
+        });
+      }
+
+      function getDay(key) {
+        const raw = dayCache[key];
+        if (!raw) {
+          return {
+            bulanan: [], suluk: [], holidays: [], nat: [], st: [], islam: [], school: [],
+            isRamadan: false, ramadanDay: 0, hijri: getHijri(key), hiddenCount: 0, hasAny: false,
+          };
+        }
+        const filteredHolidays = raw.holidaysRaw.filter(matchesState);
+        const filteredSchool = raw.schoolRaw.filter(matchesSchool);
+        const mode = state.filterMode;
+
+        const showTakwim = mode === 'all' || mode === 'takwim';
+        const showHoliday = mode === 'all' || mode === 'holiday';
+        const showSchool = mode === 'all' || mode === 'school';
+
+        const bulanan = showTakwim ? raw.bulanan : [];
+        const suluk = showTakwim ? raw.suluk : [];
+        const islam = showTakwim ? raw.islam : [];
+        const isRamadan = showTakwim ? raw.isRamadan : false;
+        const holidays = showHoliday ? filteredHolidays : [];
+        const school = showSchool ? filteredSchool : [];
+
+        const nat = holidays.filter((h) => h.scope === 'national' || h.scope === 'national_excl');
+        const st = holidays.filter((h) => h.scope === 'state');
+
+        const totalAvail = raw.bulanan.length + raw.suluk.length + raw.islam.length + filteredHolidays.length + filteredSchool.length;
+        const totalShown = bulanan.length + suluk.length + islam.length + holidays.length + school.length;
+
+        return {
+          bulanan,
+          suluk,
+          holidays,
+          nat,
+          st,
+          islam,
+          school,
+          isRamadan,
+          ramadanDay: raw.ramadanDay,
+          hijri: raw.hijri,
+          hiddenCount: Math.max(0, totalAvail - totalShown),
+          hasAny: totalShown > 0,
+        };
+      }
+
+      /* ----------------------------------------------------------
+         10. BUNYI SELAKAN KERTAS REALISTIK (WEB AUDIO API)
+         ---------------------------------------------------------- */
+      let audioCtx = null;
+      let audioMaster = null;
+      let audioUnlocked = false;
+
+      // Sediakan konteks audio & pemampat lembut supaya bunyi jelas tanpa herotan
+      function ensureAudio() {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        if (!audioCtx) {
+          audioCtx = new AC();
+          const comp = audioCtx.createDynamicsCompressor();
+          comp.threshold.value = -16;
+          comp.knee.value = 18;
+          comp.ratio.value = 3;
+          comp.attack.value = 0.004;
+          comp.release.value = 0.14;
+
+          audioMaster = audioCtx.createGain();
+          audioMaster.gain.value = 0.9;
+          audioMaster.connect(comp);
+          comp.connect(audioCtx.destination);
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+        return audioCtx;
+      }
+
+      // Aktifkan audio pada sentuhan/klik pertama (penting untuk Safari iPhone & Chrome mudah alih)
+      function unlockAudio() {
+        if (audioUnlocked) return;
+        try {
+          const ctx = ensureAudio();
+          if (!ctx) return;
+          const silent = ctx.createBuffer(1, 1, ctx.sampleRate);
+          const src = ctx.createBufferSource();
+          src.buffer = silent;
+          src.connect(ctx.destination);
+          src.start(0);
+          audioUnlocked = true;
+        } catch (err) {
+          /* Abaikan jika peranti menyekat audio */
+        }
+      }
+
+      // Jana hingar bertekstur gentian kertas (campuran pink + putih)
+      function createPaperNoiseBuffer(ctx, dur, crinkle = 0.15) {
+        const len = Math.max(128, Math.floor(ctx.sampleRate * dur));
+        const buffer = ctx.createBuffer(1, len, ctx.sampleRate);
+        const data = buffer.getChannelData(0);
+        let b0 = 0;
+        let b1 = 0;
+        for (let i = 0; i < len; i++) {
+          const white = Math.random() * 2 - 1;
+          b0 = 0.86 * b0 + white * 0.24;
+          b1 = 0.55 * b1 + white * 0.45;
+          const fiber = (Math.random() > 0.985) ? (white * crinkle * 1.8) : 0;
+          data[i] = Math.max(-1, Math.min(1, b0 * 0.55 + b1 * 0.5 + fiber));
+        }
+        return buffer;
+      }
+
+      // Mainkan bunyi selakan mengikut jenis: 'month' | 'day' | 'lift' | 'settle' | 'tab'
+      function playFlipSound(kind = 'month') {
+        if (!state.soundOn) return;
+        if (kind === true) kind = 'day';
+        else if (kind === false) kind = 'month';
+
+        try {
+          const ctx = ensureAudio();
+          if (!ctx || !audioMaster) return;
+          const now = ctx.currentTime;
+
+          // Sentuhan ringan ketika mula menarik bucu kertas
+          if (kind === 'lift') {
+            const dur = 0.11;
+            const src = ctx.createBufferSource();
+            src.buffer = createPaperNoiseBuffer(ctx, dur, 0.35);
+            const bp = ctx.createBiquadFilter();
+            bp.type = 'bandpass';
+            bp.frequency.setValueAtTime(1750, now);
+            bp.frequency.exponentialRampToValueAtTime(2800, now + dur);
+            bp.Q.value = 1.6;
+            const gain = ctx.createGain();
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.linearRampToValueAtTime(0.16, now + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+            src.connect(bp);
+            bp.connect(gain);
+            gain.connect(audioMaster);
+            src.start(now);
+            return;
+          }
+
+          // Bunyi kertas kembali rata jika seretan dilepas separuh jalan
+          if (kind === 'settle') {
+            const dur = 0.14;
+            const src = ctx.createBufferSource();
+            src.buffer = createPaperNoiseBuffer(ctx, dur, 0.1);
+            const lp = ctx.createBiquadFilter();
+            lp.type = 'lowpass';
+            lp.frequency.setValueAtTime(1300, now);
+            lp.frequency.exponentialRampToValueAtTime(480, now + dur);
+            const gain = ctx.createGain();
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.linearRampToValueAtTime(0.13, now + 0.025);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+            src.connect(lp);
+            lp.connect(gain);
+            gain.connect(audioMaster);
+            src.start(now);
+            return;
+          }
+
+          // Bunyi tukar tab (12 Bulan / 1 Bulan / 1 Hari)
+          if (kind === 'tab') {
+            const dur = 0.095;
+            const src = ctx.createBufferSource();
+            src.buffer = createPaperNoiseBuffer(ctx, dur, 0.25);
+            const bp = ctx.createBiquadFilter();
+            bp.type = 'bandpass';
+            bp.frequency.setValueAtTime(1450, now);
+            bp.frequency.exponentialRampToValueAtTime(2200, now + dur);
+            bp.Q.value = 1.5;
+            const gain = ctx.createGain();
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.linearRampToValueAtTime(0.14, now + 0.015);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+            src.connect(bp);
+            bp.connect(gain);
+            gain.connect(audioMaster);
+            src.start(now);
+            return;
+          }
+
+          // Bunyi penuh selakan helaian kalendar ('month' lebih berat, 'day' lebih ringan & rangup)
+          const isDay = kind === 'day';
+          const dur = isDay ? 0.28 : 0.38;
+
+          // Lapisan 1: Bucu kertas mula terangkat (crinkle ringkas)
+          const pickDur = isDay ? 0.048 : 0.06;
+          const pickSrc = ctx.createBufferSource();
+          pickSrc.buffer = createPaperNoiseBuffer(ctx, pickDur, 0.45);
+          const pickBp = ctx.createBiquadFilter();
+          pickBp.type = 'bandpass';
+          pickBp.frequency.setValueAtTime(isDay ? 2550 : 2150, now);
+          pickBp.frequency.exponentialRampToValueAtTime(3250, now + pickDur);
+          pickBp.Q.value = 2.0;
+          const pickGain = ctx.createGain();
+          pickGain.gain.setValueAtTime(0.0001, now);
+          pickGain.gain.linearRampToValueAtTime(isDay ? 0.2 : 0.24, now + 0.012);
+          pickGain.gain.exponentialRampToValueAtTime(0.0001, now + pickDur);
+          pickSrc.connect(pickBp);
+          pickBp.connect(pickGain);
+          pickGain.connect(audioMaster);
+          pickSrc.start(now);
+
+          // Lapisan 2: Desiran utama helaian kertas menyelak udara
+          const sweepSrc = ctx.createBufferSource();
+          sweepSrc.buffer = createPaperNoiseBuffer(ctx, dur, 0.22);
+          const sweepBp = ctx.createBiquadFilter();
+          sweepBp.type = 'bandpass';
+          sweepBp.frequency.setValueAtTime(isDay ? 880 : 640, now + 0.02);
+          sweepBp.frequency.exponentialRampToValueAtTime(isDay ? 2250 : 1850, now + dur * 0.42);
+          sweepBp.frequency.exponentialRampToValueAtTime(isDay ? 980 : 760, now + dur);
+          sweepBp.Q.value = 0.95;
+          const sweepGain = ctx.createGain();
+          sweepGain.gain.setValueAtTime(0.0001, now + 0.015);
+          sweepGain.gain.linearRampToValueAtTime(isDay ? 0.29 : 0.36, now + dur * 0.32);
+          sweepGain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+          sweepSrc.connect(sweepBp);
+          sweepBp.connect(sweepGain);
+          sweepGain.connect(audioMaster);
+          sweepSrc.start(now + 0.015);
+
+          // Lapisan 2b: Kilau geseran halus frekuensi tinggi (agar jelas di pembesar suara telefon)
+          const airSrc = ctx.createBufferSource();
+          airSrc.buffer = createPaperNoiseBuffer(ctx, dur * 0.8, 0.3);
+          const airHp = ctx.createBiquadFilter();
+          airHp.type = 'highpass';
+          airHp.frequency.setValueAtTime(2800, now + 0.02);
+          const airGain = ctx.createGain();
+          airGain.gain.setValueAtTime(0.0001, now + 0.02);
+          airGain.gain.linearRampToValueAtTime(isDay ? 0.085 : 0.1, now + dur * 0.3);
+          airGain.gain.exponentialRampToValueAtTime(0.0001, now + dur * 0.82);
+          airSrc.connect(airHp);
+          airHp.connect(airGain);
+          airGain.connect(audioMaster);
+          airSrc.start(now + 0.02);
+
+          // Lapisan 3: Tepukan lembut kertas mendarat semula di atas timbunan
+          const landAt = now + dur * 0.68;
+          const thumpDur = isDay ? 0.065 : 0.085;
+          const thumpSrc = ctx.createBufferSource();
+          thumpSrc.buffer = createPaperNoiseBuffer(ctx, thumpDur, 0.05);
+          const thumpLp = ctx.createBiquadFilter();
+          thumpLp.type = 'lowpass';
+          thumpLp.frequency.setValueAtTime(isDay ? 560 : 420, landAt);
+          const thumpGain = ctx.createGain();
+          thumpGain.gain.setValueAtTime(0.0001, landAt);
+          thumpGain.gain.linearRampToValueAtTime(isDay ? 0.14 : 0.2, landAt + 0.012);
+          thumpGain.gain.exponentialRampToValueAtTime(0.0001, landAt + thumpDur);
+          thumpSrc.connect(thumpLp);
+          thumpLp.connect(thumpGain);
+          thumpGain.connect(audioMaster);
+          thumpSrc.start(landAt);
+
+          const osc = ctx.createOscillator();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(isDay ? 132 : 112, landAt);
+          osc.frequency.exponentialRampToValueAtTime(isDay ? 72 : 58, landAt + 0.07);
+          const oscGain = ctx.createGain();
+          oscGain.gain.setValueAtTime(0.0001, landAt);
+          oscGain.gain.linearRampToValueAtTime(isDay ? 0.055 : 0.085, landAt + 0.008);
+          oscGain.gain.exponentialRampToValueAtTime(0.0001, landAt + 0.072);
+          osc.connect(oscGain);
+          oscGain.connect(audioMaster);
+          osc.start(landAt);
+          osc.stop(landAt + 0.075);
+        } catch (err) {
+          /* Abaikan jika pelayar menyekat audio automatik */
+        }
+      }
+
+      /* ----------------------------------------------------------
+         11. ENJIN LIPATAN KERTAS GAYA jQUERY TURN.JS (REAL-TIME CURL)
+         ---------------------------------------------------------- */
+      let activeCurl = null;
+      let curlDragSuppressClick = false;
+      let suppressClickTimer = null;
+
+      function sanitizeCloneHtml(html) {
+        return html.replace(/\s+id="[^"]*"/g, '');
+      }
+
+      // Laluan sudut kanan bawah yang ditarik membentuk lengkungan pepenjuru lembut
+      function computePeelPoint(W, H, t, liftBias = 0.14) {
+        const clamped = Math.max(0, Math.min(1, t));
+        const px = W - clamped * (2.18 * W);
+        const arc = Math.sin(Math.PI * clamped);
+        const py = H - arc * (0.22 * H + liftBias * 0.26 * H);
+        return { x: px, y: Math.min(H, Math.max(-0.18 * H, py)) };
+      }
+
+      // Pemotongan poligon Sutherland-Hodgman mengikut garis lipatan
+      function clipHalfPlane(poly, M, n, keepPositive) {
+        const out = [];
+        const len = poly.length;
+        const sign = keepPositive ? 1 : -1;
+        for (let i = 0; i < len; i++) {
+          const a = poly[i];
+          const b = poly[(i + 1) % len];
+          const da = ((a.x - M.x) * n.x + (a.y - M.y) * n.y) * sign;
+          const db = ((b.x - M.x) * n.x + (b.y - M.y) * n.y) * sign;
+          const aIn = da >= 0;
+          const bIn = db >= 0;
+          if (aIn && bIn) {
+            out.push(b);
+          } else if (aIn && !bIn) {
+            const frac = da / (da - db);
+            out.push({ x: a.x + (b.x - a.x) * frac, y: a.y + (b.y - a.y) * frac });
+          } else if (!aIn && bIn) {
+            const frac = da / (da - db);
+            out.push({ x: a.x + (b.x - a.x) * frac, y: a.y + (b.y - a.y) * frac });
+            out.push(b);
+          }
+        }
+        return out;
+      }
+
+      // Pantulan tepat setiap bucu melintasi paksi lipatan kertas
+      function reflectPoint(q, M, n) {
+        const dist = (q.x - M.x) * n.x + (q.y - M.y) * n.y;
+        return { x: q.x - 2 * dist * n.x, y: q.y - 2 * dist * n.y };
+      }
+
+      function toPolyCss(pts, ox, oy) {
+        return `polygon(${pts.map((pt) => `${(pt.x + ox).toFixed(1)}px ${(pt.y + oy).toFixed(1)}px`).join(', ')})`;
+      }
+
+      function easeInOutQuad(u) {
+        return u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
+      }
+
+      function flushActiveFlip() {
+        if (activeCurl) {
+          activeCurl.forceEnd();
+        }
+      }
+
+      function createCurlSession(stage, sheet, direction, targetHtml, commitFn, isDrag = false) {
+        flushActiveFlip();
+
+        const rect = sheet.getBoundingClientRect();
+        const W = Math.max(120, rect.width);
+        const H = Math.max(160, rect.height);
+        const span = Math.hypot(W, H) * 1.45;
+        const padX = Math.ceil(W * 1.25);
+        const padY = Math.ceil(H * 0.65);
+
+        const basePoly = [
+          { x: 0, y: 0 },
+          { x: W, y: 0 },
+          { x: W, y: H },
+          { x: 0, y: H },
+        ];
+        const corner = { x: W, y: H };
+
+        const currentClean = sanitizeCloneHtml(sheet.innerHTML);
+        const targetClean = sanitizeCloneHtml(targetHtml);
+        const frontHtml = direction === 'next' ? currentClean : targetClean;
+
+        const overlay = document.createElement('div');
+        overlay.className = 'curl-overlay';
+        overlay.setAttribute('aria-hidden', 'true');
+
+        const clipBox = document.createElement('div');
+        clipBox.className = 'curl-clip-box';
+
+        if (direction === 'next') {
+          const underSheet = document.createElement('div');
+          underSheet.className = 'curl-under-sheet paper-card';
+          underSheet.innerHTML = targetClean;
+          clipBox.appendChild(underSheet);
+        }
+
+        const castShadow = document.createElement('div');
+        castShadow.className = 'curl-cast-shadow';
+        castShadow.style.width = `${span}px`;
+        castShadow.style.height = `${span * 2}px`;
+        clipBox.appendChild(castShadow);
+
+        const frontSheet = document.createElement('div');
+        frontSheet.className = 'curl-front-sheet paper-card';
+        frontSheet.innerHTML = frontHtml;
+        clipBox.appendChild(frontSheet);
+
+        const flapWrap = document.createElement('div');
+        flapWrap.className = 'curl-flap-shadow-wrap';
+
+        const flap = document.createElement('div');
+        flap.className = 'curl-flap';
+        flap.style.left = `${-padX}px`;
+        flap.style.top = `${-padY}px`;
+        flap.style.width = `${W + padX * 2}px`;
+        flap.style.height = `${H + padY * 2}px`;
+
+        const bleed = document.createElement('div');
+        bleed.className = 'curl-bleed';
+        bleed.style.left = `${padX}px`;
+        bleed.style.top = `${padY}px`;
+        bleed.style.width = `${W}px`;
+        bleed.style.height = `${H}px`;
+        bleed.innerHTML = frontHtml;
+
+        const underShade = document.createElement('div');
+        underShade.className = 'curl-underside-shade';
+        underShade.style.width = `${span}px`;
+        underShade.style.height = `${span * 2}px`;
+
+        flap.appendChild(bleed);
+        flap.appendChild(underShade);
+        flapWrap.appendChild(flap);
+
+        overlay.appendChild(clipBox);
+        overlay.appendChild(flapWrap);
+        stage.appendChild(overlay);
+
+        let curProgress = direction === 'next' ? 0 : 1;
+        let curLift = 0.14;
+        let rafId = null;
+        let rustlePlayed = !isDrag;
+        let committed = false;
+        let ended = false;
+
+        function setProgress(t, liftBias = curLift) {
+          if (ended) return;
+          curProgress = Math.max(0, Math.min(1, t));
+          curLift = liftBias;
+
+          if (isDrag && !rustlePlayed && ((direction === 'next' && curProgress > 0.06) || (direction === 'prev' && curProgress < 0.94))) {
+            rustlePlayed = true;
+            playFlipSound('lift');
+          }
+
+          if (curProgress <= 0.002) {
+            frontSheet.style.opacity = '1';
+            frontSheet.style.clipPath = 'none';
+            frontSheet.style.webkitClipPath = 'none';
+            flapWrap.style.opacity = '0';
+            castShadow.style.opacity = '0';
+            return;
+          }
+
+          if (curProgress >= 0.998) {
+            frontSheet.style.opacity = '0';
+            flapWrap.style.opacity = '0';
+            castShadow.style.opacity = '0';
+            return;
+          }
+
+          const P = computePeelPoint(W, H, curProgress, curLift);
+          const vx = corner.x - P.x;
+          const vy = corner.y - P.y;
+          const len = Math.hypot(vx, vy);
+          if (len < 0.5) {
+            frontSheet.style.opacity = '1';
+            frontSheet.style.clipPath = 'none';
+            frontSheet.style.webkitClipPath = 'none';
+            flapWrap.style.opacity = '0';
+            castShadow.style.opacity = '0';
+            return;
+          }
+
+          const n = { x: vx / len, y: vy / len };
+          const M = { x: (corner.x + P.x) / 2, y: (corner.y + P.y) / 2 };
+          const deg = (Math.atan2(n.y, n.x) * 180) / Math.PI;
+
+          const flatPoly = clipHalfPlane(basePoly, M, n, false);
+          if (flatPoly.length >= 3) {
+            const flatCss = toPolyCss(flatPoly, 0, 0);
+            frontSheet.style.opacity = '1';
+            frontSheet.style.clipPath = flatCss;
+            frontSheet.style.webkitClipPath = flatCss;
+          } else {
+            frontSheet.style.opacity = '0';
+          }
+
+          const foldedPoly = clipHalfPlane(basePoly, M, n, true);
+          const edgeFade = Math.max(0, Math.min(1, curProgress / 0.07, (1 - curProgress) / 0.13));
+
+          if (foldedPoly.length >= 3 && edgeFade > 0.01) {
+            const reflPoly = foldedPoly.map((pt) => reflectPoint(pt, M, n));
+            const flapCss = toPolyCss(reflPoly, padX, padY);
+            flap.style.clipPath = flapCss;
+            flap.style.webkitClipPath = flapCss;
+            flapWrap.style.opacity = String(edgeFade);
+
+            const k = M.x * n.x + M.y * n.y;
+            const a = 1 - 2 * n.x * n.x;
+            const b = -2 * n.x * n.y;
+            const d = 1 - 2 * n.y * n.y;
+            const e = 2 * k * n.x;
+            const f = 2 * k * n.y;
+            bleed.style.transform = `matrix(${a.toFixed(4)}, ${b.toFixed(4)}, ${b.toFixed(4)}, ${d.toFixed(4)}, ${e.toFixed(2)}, ${f.toFixed(2)})`;
+
+            underShade.style.left = `${(M.x + padX).toFixed(1)}px`;
+            underShade.style.top = `${(M.y + padY).toFixed(1)}px`;
+            underShade.style.transform = `translate(0, -50%) rotate(${(deg + 180).toFixed(2)}deg)`;
+
+            castShadow.style.left = `${M.x.toFixed(1)}px`;
+            castShadow.style.top = `${M.y.toFixed(1)}px`;
+            castShadow.style.transform = `translate(0, -50%) rotate(${deg.toFixed(2)}deg)`;
+            castShadow.style.opacity = String(edgeFade);
+          } else {
+            flapWrap.style.opacity = '0';
+            castShadow.style.opacity = '0';
+          }
+        }
+
+        function cleanup(shouldCommit) {
+          if (ended) return;
+          ended = true;
+          if (rafId) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+          }
+          if (shouldCommit && !committed) {
+            committed = true;
+            commitFn();
+          }
+          if (overlay.parentNode) overlay.remove();
+          state.isFlipping = false;
+          if (activeCurl === session) activeCurl = null;
+        }
+
+        function animateTo(targetT, shouldCommit, durationOverride) {
+          if (ended) return;
+          if (rafId) cancelAnimationFrame(rafId);
+
+          const startT = curProgress;
+          const startLift = curLift;
+          const endLift = 0.14;
+          const dist = Math.abs(targetT - startT);
+          const dur = durationOverride || Math.max(220, Math.min(720, dist * 700));
+          const startTime = performance.now();
+
+          const step = (now) => {
+            if (ended) return;
+            const u = Math.min(1, (now - startTime) / dur);
+            const eased = easeInOutQuad(u);
+            setProgress(startT + (targetT - startT) * eased, startLift + (endLift - startLift) * eased);
+            if (u < 1) {
+              rafId = requestAnimationFrame(step);
+            } else {
+              cleanup(shouldCommit);
+            }
+          };
+          rafId = requestAnimationFrame(step);
+        }
+
+        const session = {
+          setProgress,
+          getProgress: () => curProgress,
+          finish: (commit, dur) => {
+            if (isDrag) {
+              playFlipSound(commit ? (stage.id === 'monthFlipStage' ? 'month' : 'day') : 'settle');
+            }
+            animateTo(commit ? (direction === 'next' ? 1 : 0) : (direction === 'next' ? 0 : 1), commit, dur);
+          },
+          forceEnd: () => cleanup(true),
+          cancel: () => cleanup(false),
+        };
+
+        activeCurl = session;
+        state.isFlipping = true;
+        setProgress(curProgress, curLift);
+        return session;
+      }
+
+      function performPaperFlip(stageId, sheetId, direction, targetHtml, commitFn) {
+        const stage = document.getElementById(stageId);
+        const sheet = document.getElementById(sheetId);
+        if (!stage || !sheet) {
+          commitFn();
+          return;
+        }
+        const isMonth = stageId === 'monthFlipStage';
+        playFlipSound(isMonth ? 'month' : 'day');
+        const session = createCurlSession(stage, sheet, direction, targetHtml, commitFn, false);
+        session.finish(true, isMonth ? 700 : 620);
+      }
+
+      /* ----------------------------------------------------------
+         12. KOMPONEN KAD PERINCIAN TARIKH (BERSIH & BERBEZA WARNA)
+         ---------------------------------------------------------- */
+      function renderDetailCards(info, showReveal = true) {
+        const parts = [];
+
+        // 1. Majlis Bulanan & Lailatul Zikri
+        info.bulanan.forEach((b) => {
+          const sched = b.schedule
+            ? `<div class="mt-2.5 pt-2.5 border-t border-emeraldBrand-200/70 space-y-1.5">
+                ${b.schedule.map((s) => `
+                  <div class="rounded-lg bg-white px-2.5 py-2 text-xs leading-snug border border-emeraldBrand-100">
+                    <span class="font-bold text-emeraldBrand-700">${esc(s.session)}:</span>
+                    <span class="text-stone-700"> ${esc(s.items)}</span>
+                  </div>
+                `).join('')}
+              </div>`
+            : '';
+          parts.push(`
+            <div class="rounded-xl bg-emeraldBrand-50 border border-emeraldBrand-200 p-3">
+              <div class="flex items-start gap-2.5">
+                <span class="w-6 h-6 rounded-lg bg-emeraldBrand-700 border border-goldAccent-400 flex items-center justify-center shrink-0 mt-0.5 text-goldAccent-300 text-[10px]">◆</span>
+                <div class="min-w-0 flex-1">
+                  <p class="text-[10px] font-bold uppercase tracking-wider text-emeraldBrand-700">Takwim Utama</p>
+                  <h4 class="font-bold text-sm text-emeraldBrand-800">${esc(b.title)}</h4>
+                  ${b.note ? `<p class="text-[11px] text-emeraldBrand-800/80 mt-0.5">${esc(b.note)}</p>` : ''}
+                  ${sched}
+                </div>
+              </div>
+            </div>
+          `);
+        });
+
+        // 2. Program Suluk
+        info.suluk.forEach((s) => {
+          const pct = Math.round((s.dayNum / s.totalDays) * 100);
+          parts.push(`
+            <div class="rounded-xl suluk-strip border border-emeraldBrand-600/25 p-3">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-emeraldBrand-700">✦ Program Suluk</span>
+                <span class="text-[10px] font-semibold bg-white/90 text-emeraldBrand-800 px-2 py-0.5 rounded-full">Hari ${s.dayNum}/${s.totalDays}</span>
+              </div>
+              <h4 class="font-bold text-sm text-emeraldBrand-800">${esc(s.title)}</h4>
+              <p class="text-[11px] text-emeraldBrand-800/80 mt-0.5">${formatShort(s.start)} – ${formatShort(s.end)}</p>
+              <div class="mt-2 h-1.5 rounded-full bg-white/80 overflow-hidden">
+                <div class="h-full suluk-solid rounded-full transition-all duration-500" style="width:${pct}%"></div>
+              </div>
+              ${s.note ? `<p class="text-[11px] italic text-emeraldBrand-800/75 mt-1.5">${esc(s.note)}</p>` : ''}
+            </div>
+          `);
+        });
+
+        // 3. Cuti Umum Malaysia
+        info.holidays.forEach((h) => {
+          const isNat = h.scope === 'national' || h.scope === 'national_excl';
+          parts.push(`
+            <div class="rounded-xl ${isNat ? 'bg-holidayRed-50 border border-holidayRed-100' : 'bg-white border border-dashed border-holidayRed-600/45'} p-3">
+              <div class="flex items-start gap-2.5">
+                <span class="w-6 h-6 rounded-full shrink-0 mt-0.5 flex items-center justify-center text-[10px] font-bold ${isNat ? 'bg-holidayRed-600 text-white' : 'border-2 border-holidayRed-600 text-holidayRed-700 bg-white'}">
+                  ${isNat ? 'K' : 'N'}
+                </span>
+                <div class="min-w-0 flex-1">
+                  <p class="text-[10px] font-bold uppercase tracking-wider text-holidayRed-700">
+                    ${isNat ? 'Cuti Kebangsaan' : 'Cuti Negeri'}
+                  </p>
+                  <h4 class="font-bold text-sm text-stone-900">${esc(h.name)}</h4>
+                  <p class="text-[11px] text-stone-600 mt-0.5">${esc(h.statesLabel)}</p>
+                </div>
+              </div>
+            </div>
+          `);
+        });
+
+        // 4. Tarikh Islam & Ramadan
+        if (info.islam.length) {
+          info.islam.forEach((i) => {
+            parts.push(`
+              <div class="rounded-xl bg-ramadanTint-50 border border-ramadanTint-100 p-3">
+                <div class="flex items-start gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-ramadanTint-100 text-ramadanTint-700 flex items-center justify-center shrink-0 mt-0.5 text-xs">☾</span>
+                  <div class="min-w-0 flex-1">
+                    <p class="text-[10px] font-bold uppercase tracking-wider text-ramadanTint-700">Tarikh Islam</p>
+                    <h4 class="font-bold text-sm text-ramadanTint-700">${esc(i.title)}</h4>
+                    ${i.note ? `<p class="text-[11px] text-stone-600 mt-0.5">${esc(i.note)}</p>` : ''}
+                  </div>
+                </div>
+              </div>
+            `);
+          });
+        } else if (info.isRamadan) {
+          parts.push(`
+            <div class="rounded-xl bg-ramadanTint-50 border border-ramadanTint-100 px-3 py-2 flex items-center gap-2 text-xs font-medium text-ramadanTint-700">
+              <span>☾</span>
+              <span>Bulan Ramadan • Hari ke-${info.ramadanDay} (1448H)</span>
+            </div>
+          `);
+        }
+
+        // 5. Cuti Sekolah KPM (Gabungkan nama sama)
+        if (info.school.length) {
+          const map = {};
+          info.school.forEach((s) => {
+            const k = `${s.name}|${s.note || ''}`;
+            if (!map[k]) map[k] = { ...s, groups: [] };
+            if (!map[k].groups.includes(s.group)) map[k].groups.push(s.group);
+          });
+          Object.values(map).forEach((s) => {
+            parts.push(`
+              <div class="rounded-xl bg-schoolSky-50 border border-schoolSky-100 p-3">
+                <div class="flex items-start gap-2.5">
+                  <span class="px-1.5 h-6 rounded-md bg-schoolSky-500 text-white text-[9px] font-bold flex items-center justify-center shrink-0 mt-0.5">KPM</span>
+                  <div class="min-w-0 flex-1">
+                    <p class="text-[10px] font-bold uppercase tracking-wider text-schoolSky-700">
+                      Cuti Sekolah • Kump. ${s.groups.sort().join(' & ')}
+                    </p>
+                    <h4 class="font-bold text-sm text-stone-900">${esc(s.name)}</h4>
+                    ${s.note ? `<p class="text-[11px] text-stone-600 mt-0.5">${esc(s.note)}</p>` : ''}
+                  </div>
+                </div>
+              </div>
+            `);
+          });
+        }
+
+        if (!parts.length) {
+          parts.push(`
+            <div class="rounded-xl bg-stone-50 border border-stone-200/80 p-4 text-center text-xs text-stone-500">
+              Tiada acara suluk atau cuti pada tarikh ini mengikut penapis semasa.
+            </div>
+          `);
+        }
+
+        if (showReveal && info.hiddenCount > 0) {
+          parts.push(`
+            <button type="button" data-reset-mode="true"
+              class="w-full rounded-xl border border-stone-200 bg-stone-50 hover:bg-stone-100 px-3 py-2 text-[11px] font-semibold text-stone-700 transition">
+              + ${info.hiddenCount} maklumat lain disembunyikan — tunjuk semua
+            </button>
+          `);
+        }
+
+        return parts.join('');
+      }
+
+      /* ----------------------------------------------------------
+         13. MOD A: 12 BULAN (BERSIH, RINGKAS, TIDAK SERABUT)
+         ---------------------------------------------------------- */
+      function renderYearView() {
+        const grid = document.getElementById('yearGrid');
+        let html = '';
+
+        for (let m = 0; m < 12; m++) {
+          const total = daysInMonth(m);
+          const start = firstDow(m);
+          let takwimCount = 0;
+          let sulukFound = false;
+          let holidayCount = 0;
+          let cells = '';
+
+          for (let i = 0; i < start; i++) cells += `<div class="h-8"></div>`;
+
+          for (let d = 1; d <= total; d++) {
+            const key = makeKey(m, d);
+            const info = getDay(key);
+            const isSun = (start + d - 1) % 7 === 0;
+            const isSel = key === state.selectedDate;
+
+            takwimCount += info.bulanan.length;
+            if (info.suluk.length) sulukFound = true;
+            holidayCount += info.holidays.length;
+
+            let cellBg = 'hover:bg-stone-100';
+            if (info.suluk.length) cellBg = 'suluk-strip hover:brightness-95';
+            else if (info.isRamadan) cellBg = 'bg-ramadanTint-50/90 hover:bg-ramadanTint-100/80';
+
+            let inner = `<span class="font-display cal-num font-bold text-[13px] ${isSun ? 'text-holidayRed-700/85' : 'text-stone-700'}">${d}</span>`;
+            if (info.bulanan.length && info.nat.length) {
+              inner = `<span class="w-6 h-6 rounded-full bg-holidayRed-600 text-white ring-2 ring-emeraldBrand-700 flex items-center justify-center font-display cal-num text-[12.5px] font-bold">${d}</span>`;
+            } else if (info.bulanan.length) {
+              inner = `<span class="w-6 h-6 rounded-md bg-emeraldBrand-700 border border-goldAccent-400 text-white flex items-center justify-center font-display cal-num text-[12.5px] font-bold shadow-sm">${d}</span>`;
+            } else if (info.nat.length) {
+              inner = `<span class="w-6 h-6 rounded-full bg-holidayRed-600 text-white flex items-center justify-center font-display cal-num text-[12.5px] font-bold">${d}</span>`;
+            } else if (info.st.length) {
+              inner = `<span class="w-6 h-6 rounded-full border-[1.75px] border-holidayRed-600 bg-white text-holidayRed-700 flex items-center justify-center font-display cal-num text-[12.5px] font-bold">${d}</span>`;
+            }
+
+            const schoolLine = info.school.length
+              ? `<span class="absolute bottom-0.5 left-1 right-1 h-[2.5px] rounded-full bg-schoolSky-500"></span>`
+              : '';
+
+            cells += `
+              <button type="button" data-open-modal="${key}" title="${esc(formatLong(key) + ' • ' + info.hijri.full)}"
+                class="relative h-8 w-full rounded-md flex items-center justify-center transition ${cellBg} ${isSel ? 'ring-2 ring-goldAccent-400' : ''}">
+                ${inner}
+                ${schoolLine}
+              </button>
+            `;
+          }
+
+          const meta = [];
+          if (takwimCount) meta.push(`<span class="inline-flex items-center gap-1 text-emeraldBrand-700"><span class="takwim-diamond !w-1.5 !h-1.5"></span>${takwimCount} Takwim</span>`);
+          if (sulukFound) meta.push(`<span class="text-emeraldBrand-700 font-semibold">✦ Suluk</span>`);
+          if (holidayCount) meta.push(`<span class="text-holidayRed-700">● ${holidayCount} Cuti</span>`);
+
+          html += `
+            <article class="paper-card rounded-2xl overflow-hidden flex flex-col hover:-translate-y-0.5 hover:border-goldAccent-400/70 transition duration-200">
+              <button type="button" data-open-month="${m}"
+                class="px-4 py-3 flex items-center justify-between border-b border-stone-100 hover:bg-stone-50/80 transition text-left group">
+                <div>
+                  <h3 class="font-sans font-bold text-[15px] sm:text-base tracking-tight text-emeraldBrand-800 leading-none">${MONTHS_MS[m]}</h3>
+                  <p class="text-[10px] text-stone-400 mt-1 font-medium">${getHijriSpan(m)}</p>
+                </div>
+                <span class="no-print text-[11px] font-semibold text-emeraldBrand-700 opacity-70 group-hover:opacity-100 group-hover:translate-x-0.5 transition">
+                  Buka ›
+                </span>
+              </button>
+
+              <div class="p-3 flex-1">
+                <div class="grid grid-cols-7 gap-0.5 text-center mb-1">
+                  ${DAYS_INITIAL.map((l, idx) => `<span class="text-[10px] font-semibold ${idx === 0 ? 'text-holidayRed-600/80' : 'text-stone-400'}">${l}</span>`).join('')}
+                </div>
+                <div class="grid grid-cols-7 gap-0.5">${cells}</div>
+              </div>
+
+              ${meta.length ? `<div class="px-4 py-2 bg-stone-50/75 border-t border-stone-100 flex flex-wrap items-center gap-x-3 gap-y-1 text-[10px] font-medium">${meta.join('')}</div>` : ''}
+            </article>
+          `;
+        }
+
+        grid.innerHTML = html;
+      }
+
+      /* ----------------------------------------------------------
+         14. MOD B: 1 BULAN (KALENDAR DINDING BERSIH + BUCU LIPATAN)
+         ---------------------------------------------------------- */
+      function buildMonthSheetHtml(m, selDate) {
+        const total = daysInMonth(m);
+        const start = firstDow(m);
+
+        let cells = '';
+        for (let i = 0; i < start; i++) {
+          cells += `<div class="min-h-[54px] sm:min-h-[76px]"></div>`;
+        }
+
+        for (let d = 1; d <= total; d++) {
+          const key = makeKey(m, d);
+          const info = getDay(key);
+          const colIdx = (start + d - 1) % 7;
+          const isSun = colIdx === 0;
+          const isSel = key === selDate;
+
+          const hasSuluk = info.suluk.length > 0;
+          const prevKey = addDays(key, -1);
+          const nextKey = addDays(key, 1);
+          const prevSuluk = colIdx > 0 && prevKey && getDay(prevKey).suluk.length > 0;
+          const nextSuluk = colIdx < 6 && nextKey && getDay(nextKey).suluk.length > 0;
+
+          let bgCls = 'bg-white hover:bg-stone-50';
+          let radiusCls = 'rounded-xl';
+          if (hasSuluk) {
+            bgCls = 'suluk-strip hover:brightness-[0.97]';
+            if (prevSuluk && nextSuluk) radiusCls = 'rounded-none';
+            else if (prevSuluk) radiusCls = 'rounded-r-xl rounded-l-none';
+            else if (nextSuluk) radiusCls = 'rounded-l-xl rounded-r-none';
+          } else if (info.isRamadan) {
+            bgCls = 'bg-ramadanTint-50/90 hover:bg-ramadanTint-100/70';
+          }
+
+          const hasTakwim = info.bulanan.length > 0;
+          const hasNat = info.nat.length > 0;
+          const hasSt = info.st.length > 0;
+
+          let numColor = isSun ? 'text-holidayRed-700' : 'text-stone-900';
+          if (hasNat) numColor = 'text-holidayRed-700';
+          else if (hasTakwim || hasSuluk) numColor = 'text-emeraldBrand-800';
+
+          const dots = [];
+          if (hasTakwim) dots.push(`<span class="takwim-diamond !w-2 !h-2"></span>`);
+          if (hasNat) dots.push(`<span class="w-2 h-2 rounded-full bg-holidayRed-600"></span>`);
+          else if (hasSt) dots.push(`<span class="w-2 h-2 rounded-full border-[1.75px] border-holidayRed-600 bg-white"></span>`);
+          if (info.islam.length && !hasTakwim && !hasNat) dots.push(`<span class="w-1.5 h-1.5 rounded-full bg-ramadanTint-600"></span>`);
+
+          let desktopLabel = '';
+          if (hasTakwim) {
+            desktopLabel = `<span class="hidden sm:block text-[9px] font-semibold text-emeraldBrand-800 leading-tight truncate mt-auto">${esc(info.bulanan[0].title)}</span>`;
+          } else if (hasNat) {
+            desktopLabel = `<span class="hidden sm:block text-[9px] font-semibold text-holidayRed-700 leading-tight truncate mt-auto">${esc(info.nat[0].name)}</span>`;
+          } else if (hasSt) {
+            desktopLabel = `<span class="hidden sm:block text-[9px] font-medium text-holidayRed-700/85 leading-tight truncate mt-auto">${esc(info.st[0].name)}</span>`;
+          } else if (hasSuluk && (!prevSuluk || d === 1)) {
+            desktopLabel = `<span class="hidden sm:block text-[9px] font-semibold text-emeraldBrand-700 leading-tight truncate mt-auto">✦ Suluk</span>`;
+          }
+
+          const schoolBar = info.school.length
+            ? `<span class="absolute bottom-0 left-0 right-0 h-[3.5px] bg-schoolSky-500 ${radiusCls === 'rounded-xl' ? 'rounded-b-xl' : ''}"></span>`
+            : '';
+
+          const selRing = isSel
+            ? 'ring-2 ring-emeraldBrand-700 ring-offset-1 shadow-md z-10'
+            : hasTakwim
+              ? 'border border-emeraldBrand-200'
+              : hasSuluk
+                ? 'border-y border-emeraldBrand-600/20'
+                : 'border border-stone-100';
+
+          cells += `
+            <button type="button" data-select-day="${key}" id="cell-${key}"
+              class="relative min-h-[54px] sm:min-h-[76px] w-full p-1.5 sm:p-2 text-left flex flex-col justify-between transition duration-150 hover:-translate-y-0.5 hover:shadow-md hover:z-10 ${bgCls} ${radiusCls} ${selRing}">
+              <div class="flex items-start justify-between w-full gap-0.5">
+                <span class="font-display cal-num font-bold text-lg sm:text-[22px] leading-none ${numColor}">${d}</span>
+                <span class="text-[8.5px] sm:text-[9.5px] leading-none ${info.hijri.day === 1 ? 'font-bold text-goldAccent-500' : 'text-stone-400'}">
+                  ${info.hijri.day === 1 ? `${info.hijri.day} ${info.hijri.short}` : info.hijri.day}
+                </span>
+              </div>
+
+              <div class="w-full flex flex-col gap-0.5 overflow-hidden mt-1">
+                ${desktopLabel}
+                ${dots.length ? `<div class="flex items-center gap-1 ${desktopLabel ? 'sm:mt-0.5' : ''}">${dots.join('')}</div>` : ''}
+              </div>
+              ${schoolBar}
+            </button>
+          `;
+        }
+
+        const rings = Array.from({ length: 6 }, () => `<div class="flex flex-col items-center"><span class="ring-wire"></span><span class="ring-hole"></span></div>`).join('');
+
+        return `
+          <!-- Gegelung binding minimalis -->
+          <div class="px-6 sm:px-14 pt-2.5 pb-1 flex items-start justify-around bg-gradient-to-b from-stone-100/80 to-transparent">
+            ${rings}
+          </div>
+
+          <div class="px-3.5 sm:px-6 pt-2 pb-7">
+            <!-- Tajuk Bulan Bersih -->
+            <div class="flex items-baseline justify-between gap-2 pb-3 mb-3 border-b border-stone-200/80">
+              <div class="flex items-baseline gap-2 flex-wrap">
+                <h2 class="font-sans font-bold text-2xl sm:text-[28px] tracking-tight text-emeraldBrand-800 leading-none">
+                  ${MONTHS_MS[m]}
+                </h2>
+                <span class="font-sans font-medium text-lg sm:text-xl text-stone-400">2027</span>
+              </div>
+              <span class="text-[11px] sm:text-xs font-semibold text-goldAccent-500 whitespace-nowrap">
+                ☾ ${getHijriSpan(m)}
+              </span>
+            </div>
+
+            <!-- Bar Hari -->
+            <div class="grid grid-cols-7 gap-1 mb-1.5 text-center">
+              ${DAYS_SHORT.map((lbl, idx) => `
+                <span class="text-[10px] font-bold tracking-wider py-1 ${idx === 0 ? 'text-holidayRed-600' : 'text-stone-400'}">${lbl}</span>
+              `).join('')}
+            </div>
+
+            <!-- Grid Tarikh -->
+            <div class="grid grid-cols-7 gap-1">
+              ${cells}
+            </div>
+          </div>
+
+          ${m < 11 ? `
+            <button type="button" data-peel-month="next" aria-label="Selak ke bulan ${MONTHS_MS[m + 1]}" title="Tarik atau klik untuk selak ke ${MONTHS_MS[m + 1]}" class="corner-peel no-print">
+              <span class="peel-arrow">›</span>
+            </button>
+          ` : ''}
+        `;
+      }
+
+      function renderMonthSheet() {
+        const m = state.currentMonth;
+        syncMonthSelect();
+
+        ['prevMonthSide', 'prevMonthMobile'].forEach((id) => {
+          document.getElementById(id).disabled = m === 0;
+        });
+        ['nextMonthSide', 'nextMonthMobile'].forEach((id) => {
+          document.getElementById(id).disabled = m === 11;
+        });
+
+        document.getElementById('monthPaperSheet').innerHTML = buildMonthSheetHtml(m, state.selectedDate);
+        renderMonthPanels();
+      }
+
+      function renderMonthPanels() {
+        const key = state.selectedDate;
+        const info = getDay(key);
+
+        const detailEl = document.getElementById('monthDetailPanel');
+        detailEl.innerHTML = `
+          <div class="detail-pop">
+            <div class="flex items-start justify-between gap-2 pb-3 mb-3 border-b border-stone-100">
+              <div>
+                <p class="text-[10px] font-bold uppercase tracking-widest text-goldAccent-500">Dipilih</p>
+                <h3 class="font-sans font-bold text-lg sm:text-xl tracking-tight text-emeraldBrand-800 leading-tight mt-0.5">${formatLong(key)}</h3>
+                <p class="text-xs text-stone-500 mt-0.5">☾ ${info.hijri.full}</p>
+              </div>
+              <button type="button" data-open-day="${key}"
+                class="no-print shrink-0 text-[11px] font-semibold bg-emeraldBrand-50 hover:bg-emeraldBrand-700 text-emeraldBrand-700 hover:text-white border border-emeraldBrand-200 px-2.5 py-1.5 rounded-lg transition active:scale-95">
+                1 Hari ↗
+              </button>
+            </div>
+
+            <div class="space-y-2.5">${renderDetailCards(info)}</div>
+
+            <button type="button" data-copy="${key}"
+              class="no-print mt-3.5 w-full h-9 rounded-xl bg-stone-100 hover:bg-stone-200/80 text-xs font-semibold text-stone-700 transition active:scale-95">
+              Salin Ringkasan WhatsApp
+            </button>
+          </div>
+        `;
+
+        document.getElementById('mobileBarDate').textContent = `${formatLong(key)} • ${info.hijri.day} ${info.hijri.short}`;
+        const summaryParts = [];
+        info.bulanan.forEach((b) => summaryParts.push(b.title));
+        info.suluk.forEach((s) => summaryParts.push(`${s.title} (H${s.dayNum})`));
+        info.holidays.forEach((h) => summaryParts.push(h.name));
+        if (!summaryParts.length && info.school.length) summaryParts.push(info.school[0].name);
+        if (!summaryParts.length && info.isRamadan) summaryParts.push(`Ramadan ke-${info.ramadanDay}`);
+        document.getElementById('mobileBarSub').textContent = summaryParts.length ? summaryParts.join(' • ') : 'Tiada acara tercatat — tekan untuk semak';
+
+        const m = state.currentMonth;
+        const total = daysInMonth(m);
+        const rows = [];
+        const sulukSeen = new Set();
+
+        for (let d = 1; d <= total; d++) {
+          const k = makeKey(m, d);
+          const inf = getDay(k);
+          inf.suluk.forEach((s) => {
+            if (!sulukSeen.has(s.id)) {
+              sulukSeen.add(s.id);
+              const jumpK = s.start >= makeKey(m, 1) ? s.start : makeKey(m, 1);
+              rows.push(`<button type="button" data-highlight-day="${jumpK}" class="w-full text-left flex items-center justify-between gap-2 rounded-xl suluk-strip border border-emeraldBrand-600/20 px-3 py-2 hover:brightness-95 transition">
+                <span class="text-xs font-bold text-emeraldBrand-800">✦ ${esc(s.title)}</span>
+                <span class="text-[10px] font-medium text-emeraldBrand-700 whitespace-nowrap">${formatShort(s.start).replace(' 2027', '')}</span>
+              </button>`);
+            }
+          });
+          inf.bulanan.forEach((b) => {
+            rows.push(`<button type="button" data-highlight-day="${k}" class="w-full text-left flex items-center gap-2 rounded-lg px-2.5 py-1.5 hover:bg-emeraldBrand-50 transition ${k === key ? 'bg-emeraldBrand-50/90' : ''}">
+              <span class="takwim-diamond !w-2 !h-2"></span>
+              <span class="text-xs font-medium text-stone-800 truncate flex-1">${esc(b.title)}</span>
+              <span class="text-[10px] font-semibold text-emeraldBrand-700 shrink-0">${d} ${MONTHS_SHORT[m]}</span>
+            </button>`);
+          });
+          inf.holidays.forEach((h) => {
+            const isNat = h.scope === 'national' || h.scope === 'national_excl';
+            rows.push(`<button type="button" data-highlight-day="${k}" class="w-full text-left flex items-center gap-2 rounded-lg px-2.5 py-1.5 hover:bg-holidayRed-50 transition ${k === key ? 'bg-holidayRed-50/80' : ''}">
+              <span class="w-2 h-2 rounded-full shrink-0 ${isNat ? 'bg-holidayRed-600' : 'border-[1.75px] border-holidayRed-600 bg-white'}"></span>
+              <span class="text-xs font-medium text-stone-800 truncate flex-1">${esc(h.name)}</span>
+              <span class="text-[10px] font-semibold text-holidayRed-700 shrink-0">${d} ${MONTHS_SHORT[m]}</span>
+            </button>`);
+          });
+        }
+
+        document.getElementById('monthEventsList').innerHTML = `
+          <h4 class="text-xs font-bold uppercase tracking-wider text-stone-400 mb-2.5">Acara ${MONTHS_MS[m]}</h4>
+          <div class="space-y-1 max-h-64 overflow-y-auto pr-0.5">
+            ${rows.length ? rows.join('') : `<p class="text-xs text-stone-400 py-2">Tiada acara dipaparkan mengikut penapis aktif.</p>`}
+          </div>
+        `;
+      }
+
+      /* ----------------------------------------------------------
+         15. MOD C: 1 HARI (HELAIN KOYAK HARIAN BERSIH & ELEGAN)
+         ---------------------------------------------------------- */
+      function buildDaySheetHtml(key) {
+        const p = parseKey(key);
+        const info = getDay(key);
+        const hasNat = info.nat.length > 0;
+        const hasTakwim = info.bulanan.length > 0 || info.suluk.length > 0;
+        const nextKey = addDays(key, 1);
+
+        let numColor = 'text-emeraldBrand-800';
+        let accentBar = 'bg-emeraldBrand-700';
+        if (hasNat) { numColor = 'text-holidayRed-700'; accentBar = 'bg-holidayRed-600'; }
+        else if (hasTakwim) { numColor = 'text-emeraldBrand-700'; accentBar = 'bg-emeraldBrand-700'; }
+        else if (p.dow === 0) { numColor = 'text-holidayRed-700/90'; }
+
+        const rings = Array.from({ length: 4 }, () => `<div class="flex flex-col items-center"><span class="ring-wire"></span><span class="ring-hole"></span></div>`).join('');
+
+        let nearest = null;
+        if (!info.hasAny) {
+          for (let i = 1; i <= 365; i++) {
+            const cand = addDays(key, i);
+            if (cand && getDay(cand).hasAny) { nearest = cand; break; }
+          }
+        }
+
+        return `
+          <div class="h-1.5 ${accentBar}"></div>
+          <div class="px-10 pt-2.5 pb-1 flex items-start justify-around bg-gradient-to-b from-stone-100/75 to-transparent">
+            ${rings}
+          </div>
+          <div class="tear-line mx-4 mt-1 mb-4"></div>
+
+          <div class="px-5 sm:px-8 pb-8 text-center">
+            <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-stone-400">
+              ${MONTHS_MS[p.m]} ${p.y} • Malaysia
+            </p>
+            <p class="font-sans font-bold text-sm sm:text-base uppercase tracking-[0.22em] mt-1.5 ${hasNat || p.dow === 0 ? 'text-holidayRed-700' : 'text-goldAccent-500'}">
+              ${DAYS_MS[p.dow]}
+            </p>
+
+            <div class="font-display cal-num font-bold text-[92px] sm:text-[118px] leading-[0.9] my-2 select-none ${numColor}">
+              ${p.d}
+            </div>
+
+            <div class="mb-5">
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-stone-100 border border-stone-200 px-3.5 py-1 text-xs font-semibold text-stone-700">
+                <span class="text-goldAccent-500">☾</span>
+                <span>${info.hijri.full}</span>
+              </span>
+            </div>
+
+            <div class="text-left space-y-2.5">
+              ${renderDetailCards(info)}
+              ${nearest ? `
+                <button type="button" data-jump-day="${nearest}"
+                  class="no-print w-full rounded-xl bg-emeraldBrand-50 hover:bg-emeraldBrand-100 border border-emeraldBrand-200 py-2.5 text-xs font-semibold text-emeraldBrand-800 transition active:scale-95">
+                  Lompat ke acara terdekat: ${formatShort(nearest)} →
+                </button>
+              ` : ''}
+            </div>
+
+            <div class="no-print mt-5 flex gap-2">
+              <button type="button" data-copy="${key}"
+                class="flex-1 h-10 rounded-xl bg-emeraldBrand-700 hover:bg-emeraldBrand-600 text-white text-xs font-semibold shadow-sm transition active:scale-95">
+                Salin WhatsApp
+              </button>
+              <button type="button" data-open-month="${p.m}"
+                class="flex-1 h-10 rounded-xl bg-stone-100 hover:bg-stone-200/80 text-stone-700 text-xs font-semibold transition active:scale-95">
+                Bulan ${MONTHS_MS[p.m]}
+              </button>
+            </div>
+          </div>
+
+          ${nextKey ? `
+            <button type="button" data-peel-day="next" aria-label="Selak ke hari seterusnya" title="Tarik atau klik untuk selak ke hari esok" class="corner-peel no-print">
+              <span class="peel-arrow">›</span>
+            </button>
+          ` : ''}
+        `;
+      }
+
+      function renderDaySheet() {
+        const key = state.selectedDate;
+        const nextKey = addDays(key, 1);
+
+        document.getElementById('dayDateInput').value = key;
+        document.getElementById('prevDayBtn').disabled = !addDays(key, -1);
+        document.getElementById('nextDayBtn').disabled = !nextKey;
+        document.getElementById('prevDaySide').disabled = !addDays(key, -1);
+        document.getElementById('nextDaySide').disabled = !nextKey;
+
+        document.getElementById('dayPaperSheet').innerHTML = buildDaySheetHtml(key);
+        renderQuickJumps();
+      }
+
+      /* ----------------------------------------------------------
+         16. RUJUKAN LENGKAP (PANEL BOLEH LIPAT)
+         ---------------------------------------------------------- */
+      function renderRefContent() {
+        document.querySelectorAll('.ref-tab').forEach((btn) => {
+          const active = btn.dataset.refTab === state.refTab;
+          btn.className = `ref-tab px-3 py-1.5 rounded-full text-xs font-semibold border transition ${
+            active
+              ? 'bg-emeraldBrand-700 text-white border-emeraldBrand-700'
+              : 'bg-white text-stone-600 border-stone-200 hover:bg-stone-50'
+          }`;
+        });
+
+        const box = document.getElementById('refContent');
+        if (state.refTab === 'takwim') {
+          const sulukHtml = SULUK_RANGES.map((s) => `
+            <button type="button" data-jump-day="${s.start}"
+              class="text-left rounded-xl suluk-strip border border-emeraldBrand-600/25 p-3 hover:brightness-95 transition">
+              <p class="text-[10px] font-bold uppercase text-emeraldBrand-700">✦ Suluk</p>
+              <h4 class="font-bold text-sm text-emeraldBrand-800">${esc(s.title)}</h4>
+              <p class="text-xs text-stone-700 mt-0.5">${formatShort(s.start)} – ${formatShort(s.end)}</p>
+              ${s.note ? `<p class="text-[11px] italic text-emeraldBrand-800/70 mt-1">${esc(s.note)}</p>` : ''}
+            </button>
+          `).join('');
+
+          const bulananHtml = BULANAN_EVENTS.map((b) => `
+            <button type="button" data-jump-day="${b.date}"
+              class="w-full text-left flex items-center justify-between gap-2 rounded-lg border border-stone-100 hover:bg-emeraldBrand-50 px-3 py-2 transition">
+              <span class="flex items-center gap-2 min-w-0">
+                <span class="takwim-diamond !w-2 !h-2"></span>
+                <span class="text-xs font-medium text-stone-800 truncate">${esc(b.title)}</span>
+              </span>
+              <span class="text-[11px] font-semibold text-emeraldBrand-700 whitespace-nowrap">${formatShort(b.date)}</span>
+            </button>
+          `).join('');
+
+          box.innerHTML = `
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 mb-3.5">${sulukHtml}</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-1.5">${bulananHtml}</div>
+          `;
+        } else if (state.refTab === 'holiday') {
+          const list = PUBLIC_HOLIDAYS.filter(matchesState);
+          box.innerHTML = `
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-1.5">
+              ${list.map((h) => {
+                const isNat = h.scope === 'national' || h.scope === 'national_excl';
+                return `<button type="button" data-jump-day="${h.date}"
+                  class="w-full text-left flex items-center justify-between gap-2 rounded-lg border border-stone-100 hover:bg-holidayRed-50 px-3 py-2 transition">
+                  <div class="flex items-start gap-2 min-w-0">
+                    <span class="mt-0.5 w-4 h-4 rounded-full shrink-0 text-[9px] font-bold flex items-center justify-center ${isNat ? 'bg-holidayRed-600 text-white' : 'border border-holidayRed-600 text-holidayRed-700'}">${isNat ? 'K' : 'N'}</span>
+                    <div class="min-w-0">
+                      <p class="text-xs font-semibold text-stone-800 truncate">${esc(h.name)}</p>
+                      <p class="text-[10px] text-stone-500 truncate">${esc(h.statesLabel)}</p>
+                    </div>
+                  </div>
+                  <span class="text-[11px] font-semibold text-holidayRed-700 whitespace-nowrap">${formatShort(h.date)}</span>
+                </button>`;
+              }).join('')}
+            </div>
+          `;
+        } else {
+          const grpA = SCHOOL_HOLIDAYS.filter((s) => s.group === 'A');
+          const grpB = SCHOOL_HOLIDAYS.filter((s) => s.group === 'B');
+          const col = (title, sub, arr) => `
+            <div class="rounded-xl bg-schoolSky-50/70 border border-schoolSky-100 p-3">
+              <h4 class="font-bold text-xs text-schoolSky-700">${title}</h4>
+              <p class="text-[10px] text-stone-500 mb-2">${sub}</p>
+              <div class="space-y-1.5">
+                ${arr.map((s) => `
+                  <button type="button" data-jump-day="${s.start}"
+                    class="w-full text-left rounded-lg bg-white px-2.5 py-2 border border-schoolSky-100 hover:border-schoolSky-500/40 transition">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-xs font-semibold text-stone-800">${esc(s.name)}</span>
+                      <span class="text-[9px] font-bold uppercase text-schoolSky-700 bg-schoolSky-50 px-1.5 py-0.5 rounded">${s.type}</span>
+                    </div>
+                    <p class="text-[10.5px] text-stone-500 mt-0.5">${s.start === s.end ? formatLong(s.start) : `${formatShort(s.start)} – ${formatShort(s.end)}`}${s.note ? ` • ${esc(s.note)}` : ''}</p>
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+          `;
+          box.innerHTML = `<div class="grid grid-cols-1 lg:grid-cols-2 gap-3">${col('Kumpulan A (Kedah, Kelantan, Terengganu)', 'Cuti Jumaat & Sabtu', grpA)}${col('Kumpulan B (Johor & Negeri Lain / WP)', 'Cuti Sabtu & Ahad', grpB)}</div>`;
+        }
+      }
+
+      /* ----------------------------------------------------------
+         17. LACI SLID BAWAH / MODAL (MOBILE & 12 BULAN)
+         ---------------------------------------------------------- */
+      function openModal(key) {
+        state.selectedDate = key;
+        const info = getDay(key);
+        const modal = document.getElementById('detailModal');
+        const backdrop = document.getElementById('modalBackdrop');
+        const sheet = document.getElementById('modalSheet');
+
+        document.getElementById('modalBody').innerHTML = `
+          <div class="flex items-start justify-between gap-3 pb-3 mb-3 border-b border-stone-100">
+            <div>
+              <h3 id="modalTitle" class="font-sans font-bold text-lg sm:text-xl tracking-tight text-emeraldBrand-800 leading-tight">${formatLong(key)}</h3>
+              <p class="text-xs text-stone-500 mt-0.5">☾ ${info.hijri.full}</p>
+            </div>
+            <button type="button" id="closeModalBtn" aria-label="Tutup"
+              class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-600 font-bold flex items-center justify-center">×</button>
+          </div>
+          <div class="space-y-2.5">${renderDetailCards(info)}</div>
+          <div class="mt-4 pt-3 border-t border-stone-100 flex gap-2">
+            <button type="button" data-open-day="${key}"
+              class="flex-1 h-10 rounded-xl bg-emeraldBrand-700 hover:bg-emeraldBrand-600 text-white text-xs font-semibold transition active:scale-95">
+              Buka 1 Hari
+            </button>
+            <button type="button" data-copy="${key}"
+              class="flex-1 h-10 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 text-xs font-semibold transition active:scale-95">
+              Salin WhatsApp
+            </button>
+          </div>
+        `;
+
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        requestAnimationFrame(() => {
+          backdrop.classList.remove('opacity-0');
+          sheet.classList.remove('translate-y-full', 'sm:translate-y-6', 'opacity-0');
+        });
+        document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      }
+
+      function closeModal() {
+        const modal = document.getElementById('detailModal');
+        const backdrop = document.getElementById('modalBackdrop');
+        const sheet = document.getElementById('modalSheet');
+        backdrop.classList.add('opacity-0');
+        sheet.classList.add('translate-y-full', 'sm:translate-y-6', 'opacity-0');
+        setTimeout(() => {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        }, 230);
+      }
+
+      /* ----------------------------------------------------------
+         18. PENYELARASAN UI, PEMBANTU & KIRAAN LENCANA
+         ---------------------------------------------------------- */
+      function syncMonthSelect() {
+        const sel = document.getElementById('monthJumpSelect');
+        if (!sel) return;
+        if (!sel.options.length) {
+          sel.innerHTML = MONTHS_MS.map((name, idx) => `<option value="${idx}">${name} 2027</option>`).join('');
+        }
+        sel.value = String(state.currentMonth);
+      }
+
+      function renderQuickJumps() {
+        const row = document.getElementById('quickJumpRow');
+        if (!row) return;
+        row.innerHTML = QUICK_JUMPS.map((q) => {
+          const active = q.date === state.selectedDate;
+          return `<button type="button" data-jump-day="${q.date}"
+            class="shrink-0 h-8 px-3 rounded-full text-[11px] font-semibold border transition active:scale-95 ${
+              active
+                ? 'bg-emeraldBrand-700 text-white border-emeraldBrand-700 shadow-sm'
+                : 'bg-white text-stone-600 border-stone-200 hover:border-goldAccent-400 hover:bg-stone-50'
+            }">${esc(q.label)}</button>`;
+        }).join('');
+      }
+
+      let toastTimer = null;
+      function showToast(message) {
+        const el = document.getElementById('toast');
+        if (!el) return;
+        el.textContent = message;
+        el.classList.remove('opacity-0', 'translate-y-3');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          el.classList.add('opacity-0', 'translate-y-3');
+        }, 2300);
+      }
+
+      function copyWhatsApp(key) {
+        const info = getDay(key);
+        const lines = [
+          `*${formatLong(key)}*`,
+          `Hijri: ${info.hijri.full}`,
+          '',
+        ];
+        info.bulanan.forEach((b) => {
+          lines.push(`◆ *${b.title}*`);
+          if (b.schedule) {
+            b.schedule.forEach((s) => lines.push(`  • ${s.session}: ${s.items}`));
+          }
+          if (b.note) lines.push(`  _${b.note}_`);
+        });
+        info.suluk.forEach((s) => {
+          lines.push(`✦ *${s.title}* (Hari ${s.dayNum}/${s.totalDays}: ${formatShort(s.start)} – ${formatShort(s.end)})`);
+          if (s.note) lines.push(`  _${s.note}_`);
+        });
+        info.holidays.forEach((h) => {
+          lines.push(`● *Cuti Umum:* ${h.name} (${h.statesLabel})`);
+        });
+        info.islam.forEach((i) => {
+          lines.push(`☾ *Tarikh Islam:* ${i.title}`);
+        });
+        if (!info.islam.length && info.isRamadan) {
+          lines.push(`☾ Bulan Ramadan • Hari ke-${info.ramadanDay}`);
+        }
+        info.school.forEach((s) => {
+          lines.push(`▪ *Cuti Sekolah KPM (Kump. ${s.group}):* ${s.name}`);
+        });
+        if (lines.length === 3) {
+          lines.push('Tiada acara suluk atau cuti direkodkan mengikut penapis semasa.');
+        }
+        lines.push('');
+        lines.push('_Takwim Suluk dan Majlis Tawajuh Pondok Bidayatul Hidayah 2027_');
+
+        const text = lines.join('\n');
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          ta.style.top = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          ta.setSelectionRange(0, text.length);
+          const ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast(ok ? 'Ringkasan disalin untuk WhatsApp' : 'Gagal menyalin teks');
+        } catch (err) {
+          showToast('Gagal menyalin teks');
+        }
+      }
+
+      function syncToolbar() {
+        const idxMap = { year: 0, month: 1, day: 2 };
+        document.getElementById('viewSlider').style.transform = `translateX(${idxMap[state.view] * 100}%)`;
+
+        document.querySelectorAll('.view-tab').forEach((btn) => {
+          const active = btn.dataset.view === state.view;
+          btn.setAttribute('aria-selected', String(active));
+          btn.classList.toggle('text-white', active);
+          btn.classList.toggle('text-stone-600', !active);
+          btn.classList.toggle('hover:text-emeraldBrand-800', !active);
+        });
+
+        document.getElementById('countTakwim').textContent = BULANAN_EVENTS.length + SULUK_RANGES.length;
+        document.getElementById('countHoliday').textContent = PUBLIC_HOLIDAYS.filter(matchesState).length;
+
+        document.querySelectorAll('.mode-chip').forEach((btn) => {
+          const m = btn.dataset.filterMode;
+          const active = m === state.filterMode;
+          btn.className = `mode-chip shrink-0 h-9 px-3 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1.5 active:scale-95 ${
+            active
+              ? 'bg-emeraldBrand-800 text-white border-emeraldBrand-800 shadow-sm'
+              : 'bg-white text-stone-700 border-stone-200 hover:border-goldAccent-400 hover:bg-stone-50'
+          }`;
+        });
+
+        document.getElementById('stateSelect').value = state.selectedState;
+        document.getElementById('schoolGroupSelect').value = state.schoolGroup;
+        document.getElementById('schoolGroupSelect').classList.toggle('hidden', state.filterMode === 'takwim' || state.filterMode === 'holiday');
+
+        document.getElementById('viewYear').classList.toggle('hidden', state.view !== 'year');
+        document.getElementById('viewMonth').classList.toggle('hidden', state.view !== 'month');
+        document.getElementById('viewDay').classList.toggle('hidden', state.view !== 'day');
+      }
+
+      function renderCurrent() {
+        flushActiveFlip();
+        syncToolbar();
+        if (state.view === 'year') renderYearView();
+        else if (state.view === 'month') renderMonthSheet();
+        else renderDaySheet();
+        if (state.refOpen) renderRefContent();
+      }
+
+      /* ----------------------------------------------------------
+         19. NAVIGASI BULAN, HARI & MOD
+         ---------------------------------------------------------- */
+      function getDefaultDayForMonth(m) {
+        if (parseKey(state.selectedDate).m === m) return state.selectedDate;
+        return Array.from({ length: daysInMonth(m) }, (_, i) => makeKey(m, i + 1))
+          .find((k) => getDay(k).bulanan.length > 0) || makeKey(m, 1);
+      }
+
+      function changeMonth(newM) {
+        if (newM < 0 || newM > 11 || newM === state.currentMonth) return;
+        const dir = newM > state.currentMonth ? 'next' : 'prev';
+        const nextSel = getDefaultDayForMonth(newM);
+        const targetHtml = buildMonthSheetHtml(newM, nextSel);
+
+        performPaperFlip('monthFlipStage', 'monthPaperSheet', dir, targetHtml, () => {
+          state.currentMonth = newM;
+          state.selectedDate = nextSel;
+          renderMonthSheet();
+        });
+      }
+
+      function changeDay(newKey) {
+        if (!newKey || newKey === state.selectedDate) return;
+        const dir = newKey > state.selectedDate ? 'next' : 'prev';
+        const targetHtml = buildDaySheetHtml(newKey);
+
+        performPaperFlip('dayFlipStage', 'dayPaperSheet', dir, targetHtml, () => {
+          state.selectedDate = newKey;
+          state.currentMonth = parseKey(newKey).m;
+          renderDaySheet();
+        });
+      }
+
+      function switchView(newView) {
+        if (state.view === newView) return;
+        state.view = newView;
+        playFlipSound('tab');
+        if (newView === 'month') state.currentMonth = parseKey(state.selectedDate).m;
+        renderCurrent();
+      }
+
+      /* ----------------------------------------------------------
+         20. TARIKAN KERTAS MASA NYATA (TOUCH MOBILE + TETIKUS PC)
+         ---------------------------------------------------------- */
+      function attachPaperCurlDrag(stageId, sheetId, getTargetForDir) {
+        const stage = document.getElementById(stageId);
+        let drag = null;
+
+        function markSuppressClick() {
+          curlDragSuppressClick = true;
+          clearTimeout(suppressClickTimer);
+          suppressClickTimer = setTimeout(() => {
+            curlDragSuppressClick = false;
+          }, 120);
+        }
+
+        stage.addEventListener('pointerdown', (e) => {
+          if (e.pointerType === 'mouse' && e.button !== 0) return;
+          if (e.target.closest('input, select, textarea')) return;
+          if (drag) return;
+
+          if (activeCurl) flushActiveFlip();
+
+          drag = {
+            pointerId: e.pointerId,
+            startX: e.clientX,
+            startY: e.clientY,
+            lastX: e.clientX,
+            lastTime: performance.now(),
+            rect: stage.getBoundingClientRect(),
+            startedOnCorner: Boolean(e.target.closest('.corner-peel')),
+            active: false,
+            canceledScroll: false,
+            dir: null,
+            session: null,
+            vel: 0,
+          };
+        });
+
+        stage.addEventListener('pointermove', (e) => {
+          if (!drag || e.pointerId !== drag.pointerId || drag.canceledScroll) return;
+
+          const dx = e.clientX - drag.startX;
+          const dy = e.clientY - drag.startY;
+          const now = performance.now();
+
+          if (!drag.active) {
+            const absX = Math.abs(dx);
+            const absY = Math.abs(dy);
+            const dist = Math.hypot(dx, dy);
+
+            if (!drag.startedOnCorner && absY > 10 && absY > absX * 1.25) {
+              drag.canceledScroll = true;
+              return;
+            }
+
+            const crossed = drag.startedOnCorner ? dist >= 4 : (absX >= 7 && absX >= absY * 0.9);
+            if (!crossed) return;
+
+            const dir = drag.startedOnCorner && dx <= 4 ? 'next' : (dx < 0 ? 'next' : 'prev');
+            const target = getTargetForDir(dir);
+            if (!target) {
+              drag.canceledScroll = true;
+              return;
+            }
+
+            const sheet = document.getElementById(sheetId);
+            drag.dir = dir;
+            drag.active = true;
+            drag.session = createCurlSession(stage, sheet, dir, target.html, target.commit, true);
+            markSuppressClick();
+            try { stage.setPointerCapture(drag.pointerId); } catch (err) { /* abaikan */ }
+          }
+
+          if (drag.active && drag.session) {
+            const dt = Math.max(8, now - drag.lastTime) / 1000;
+            const prevT = drag.session.getProgress();
+            const widthFactor = Math.max(180, drag.rect.width * 0.85);
+            const t = drag.dir === 'next'
+              ? Math.max(0, Math.min(1, -dx / widthFactor))
+              : Math.max(0, Math.min(1, 1 - dx / widthFactor));
+
+            const liftBias = Math.max(-0.35, Math.min(0.85, (drag.startY - e.clientY) / drag.rect.height));
+            drag.session.setProgress(t, liftBias);
+            drag.vel = (t - prevT) / dt;
+            drag.lastX = e.clientX;
+            drag.lastTime = now;
+          }
+        });
+
+        function endDrag(e) {
+          if (!drag || (e && e.pointerId !== drag.pointerId)) return;
+          const d = drag;
+          drag = null;
+
+          if (d.active && d.session) {
+            markSuppressClick();
+            const p = d.session.getProgress();
+            const commit = d.startedOnCorner && d.dir === 'next'
+              ? (p > 0.06 || d.vel > 0.2)
+              : d.dir === 'next'
+                ? (p > 0.22 || d.vel > 0.5)
+                : (p < 0.78 || d.vel < -0.5);
+            d.session.finish(commit);
+          }
+        }
+
+        stage.addEventListener('pointerup', endDrag);
+        stage.addEventListener('pointercancel', endDrag);
+
+        stage.addEventListener('touchmove', (e) => {
+          if (drag && drag.active && e.cancelable) {
+            e.preventDefault();
+          }
+        }, { passive: false });
+      }
+
+      /* ----------------------------------------------------------
+         21. PENDAFTARAN SEMUA EVENT LISTENER
+         ---------------------------------------------------------- */
+      function bindEvents() {
+        document.querySelectorAll('.view-tab').forEach((btn) => {
+          btn.addEventListener('click', () => switchView(btn.dataset.view));
+        });
+
+        document.querySelectorAll('.mode-chip').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.filterMode = btn.dataset.filterMode;
+            renderCurrent();
+          });
+        });
+
+        document.getElementById('stateSelect').addEventListener('change', (e) => {
+          state.selectedState = e.target.value;
+          if (state.selectedState !== 'ALL' && state.selectedState !== 'NATIONAL_ONLY') {
+            state.schoolGroup = GROUP_A_STATES.includes(state.selectedState) ? 'A' : 'B';
+          } else {
+            state.schoolGroup = 'BOTH';
+          }
+          renderCurrent();
+        });
+
+        document.getElementById('schoolGroupSelect').addEventListener('change', (e) => {
+          state.schoolGroup = e.target.value;
+          renderCurrent();
+        });
+
+        ['prevMonthSide', 'prevMonthMobile'].forEach((id) =>
+          document.getElementById(id).addEventListener('click', () => changeMonth(state.currentMonth - 1))
+        );
+        ['nextMonthSide', 'nextMonthMobile'].forEach((id) =>
+          document.getElementById(id).addEventListener('click', () => changeMonth(state.currentMonth + 1))
+        );
+        document.getElementById('monthJumpSelect').addEventListener('change', (e) => changeMonth(Number(e.target.value)));
+
+        ['prevDayBtn', 'prevDaySide'].forEach((id) =>
+          document.getElementById(id).addEventListener('click', () => changeDay(addDays(state.selectedDate, -1)))
+        );
+        ['nextDayBtn', 'nextDaySide'].forEach((id) =>
+          document.getElementById(id).addEventListener('click', () => changeDay(addDays(state.selectedDate, 1)))
+        );
+        document.getElementById('dayDateInput').addEventListener('change', (e) => {
+          if (e.target.value && e.target.value.startsWith('2027-')) changeDay(e.target.value);
+          else { showToast('Sila pilih tarikh tahun 2027'); e.target.value = state.selectedDate; }
+        });
+
+        document.getElementById('mobileSelectedBar').addEventListener('click', () => openModal(state.selectedDate));
+
+        document.getElementById('soundToggleBtn').addEventListener('click', () => {
+          state.soundOn = !state.soundOn;
+          const btn = document.getElementById('soundToggleBtn');
+          btn.setAttribute('aria-pressed', String(state.soundOn));
+          btn.className = `h-9 px-2.5 sm:px-3 rounded-xl border flex items-center justify-center gap-1.5 shadow-sm transition active:scale-90 ${
+            state.soundOn
+              ? 'bg-emeraldBrand-50/90 border-emeraldBrand-200 hover:border-goldAccent-400 text-emeraldBrand-700'
+              : 'bg-white border-stone-200/90 hover:border-stone-300 text-stone-500'
+          }`;
+          document.getElementById('soundIconOn').classList.toggle('hidden', !state.soundOn);
+          document.getElementById('soundIconOff').classList.toggle('hidden', state.soundOn);
+          document.getElementById('soundLabel').textContent = state.soundOn ? 'Bunyi' : 'Senyap';
+          if (state.soundOn) playFlipSound('month');
+          showToast(state.soundOn ? 'Bunyi selak dihidupkan' : 'Bunyi selak dimatikan');
+        });
+        document.getElementById('printBtn').addEventListener('click', () => {
+          try { window.print(); } catch (err) { showToast('Cetakan tidak tersedia'); }
+        });
+
+        document.getElementById('toggleRefBtn').addEventListener('click', () => {
+          state.refOpen = !state.refOpen;
+          document.getElementById('toggleRefBtn').setAttribute('aria-expanded', String(state.refOpen));
+          document.getElementById('refPanel').classList.toggle('hidden', !state.refOpen);
+          document.getElementById('refChevron').style.transform = state.refOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+          if (state.refOpen) renderRefContent();
+        });
+
+        document.querySelectorAll('.ref-tab').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.refTab = btn.dataset.refTab;
+            renderRefContent();
+          });
+        });
+
+        document.getElementById('modalBackdrop').addEventListener('click', closeModal);
+
+        document.body.addEventListener('click', (e) => {
+          if (curlDragSuppressClick) return;
+          if (e.target.closest('[data-peel-month="next"]')) { changeMonth(state.currentMonth + 1); return; }
+          if (e.target.closest('[data-peel-day="next"]')) { changeDay(addDays(state.selectedDate, 1)); return; }
+
+          const modalBtn = e.target.closest('[data-open-modal]');
+          if (modalBtn) { openModal(modalBtn.dataset.openModal); return; }
+
+          const selectBtn = e.target.closest('[data-select-day]');
+          if (selectBtn) {
+            state.selectedDate = selectBtn.dataset.selectDay;
+            renderMonthSheet();
+            if (window.innerWidth < 1024) openModal(state.selectedDate);
+            return;
+          }
+
+          const hlBtn = e.target.closest('[data-highlight-day]');
+          if (hlBtn) {
+            const k = hlBtn.dataset.highlightDay;
+            state.selectedDate = k;
+            renderMonthSheet();
+            const cell = document.getElementById(`cell-${k}`);
+            if (cell) {
+              cell.classList.remove('cell-pulse');
+              void cell.offsetWidth;
+              cell.classList.add('cell-pulse');
+            }
+            return;
+          }
+
+          const monthBtn = e.target.closest('[data-open-month]');
+          if (monthBtn) {
+            const m = Number(monthBtn.dataset.openMonth);
+            state.currentMonth = m;
+            if (parseKey(state.selectedDate).m !== m) state.selectedDate = makeKey(m, 1);
+            switchView('month');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            return;
+          }
+
+          const dayBtn = e.target.closest('[data-open-day]');
+          if (dayBtn) {
+            closeModal();
+            state.selectedDate = dayBtn.dataset.openDay;
+            state.currentMonth = parseKey(state.selectedDate).m;
+            switchView('day');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            return;
+          }
+
+          const jumpBtn = e.target.closest('[data-jump-day]');
+          if (jumpBtn) {
+            const k = jumpBtn.dataset.jumpDay;
+            if (state.view === 'day') changeDay(k);
+            else {
+              state.selectedDate = k;
+              state.currentMonth = parseKey(k).m;
+              switchView('day');
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            return;
+          }
+
+          const copyBtn = e.target.closest('[data-copy]');
+          if (copyBtn) { copyWhatsApp(copyBtn.dataset.copy); return; }
+
+          if (e.target.closest('[data-reset-mode]')) {
+            state.filterMode = 'all';
+            renderCurrent();
+            if (!document.getElementById('detailModal').classList.contains('hidden')) {
+              openModal(state.selectedDate);
+            }
+          }
+        });
+
+        window.addEventListener('keydown', (e) => {
+          if (e.target.closest('input, select, textarea')) return;
+          if (e.key === 'Escape' && !document.getElementById('detailModal').classList.contains('hidden')) {
+            closeModal();
+            return;
+          }
+          if (state.view === 'month') {
+            if (e.key === 'ArrowLeft') changeMonth(state.currentMonth - 1);
+            else if (e.key === 'ArrowRight') changeMonth(state.currentMonth + 1);
+          } else if (state.view === 'day') {
+            if (e.key === 'ArrowLeft') changeDay(addDays(state.selectedDate, -1));
+            else if (e.key === 'ArrowRight') changeDay(addDays(state.selectedDate, 1));
+          }
+        });
+
+        attachPaperCurlDrag('monthFlipStage', 'monthPaperSheet', (dir) => {
+          const targetM = dir === 'next' ? state.currentMonth + 1 : state.currentMonth - 1;
+          if (targetM < 0 || targetM > 11) return null;
+          const nextSel = getDefaultDayForMonth(targetM);
+          return {
+            html: buildMonthSheetHtml(targetM, nextSel),
+            commit: () => {
+              state.currentMonth = targetM;
+              state.selectedDate = nextSel;
+              renderMonthSheet();
+            },
+          };
+        });
+
+        attachPaperCurlDrag('dayFlipStage', 'dayPaperSheet', (dir) => {
+          const targetKey = addDays(state.selectedDate, dir === 'next' ? 1 : -1);
+          if (!targetKey) return null;
+          return {
+            html: buildDaySheetHtml(targetKey),
+            commit: () => {
+              state.selectedDate = targetKey;
+              state.currentMonth = parseKey(targetKey).m;
+              renderDaySheet();
+            },
+          };
+        });
+      }
+
+      /* ----------------------------------------------------------
+         22. MULAKAN APLIKASI
+         ---------------------------------------------------------- */
+      function initApp() {
+        try {
+          buildCache();
+          bindEvents();
+          renderCurrent();
+          ['pointerdown', 'touchstart', 'keydown'].forEach((evt) => {
+            window.addEventListener(evt, unlockAudio, { once: true, passive: true });
+          });
+        } catch (err) {
+          console.error('Ralat takwim:', err);
+          showToast('Ralat semasa memuatkan kalendar');
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initApp);
+      } else {
+        initApp();
+      }
+    })();
+  </script>
+</body>
+</html>
